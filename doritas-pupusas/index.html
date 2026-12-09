@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dorita's Pupusas y Antojitos · LA y OC</title>
+<meta name="claude:search" content="Web de un negocio familiar de pupusas salvadoreñas que vende en pop-ups, festivales y catering por Los Ángeles y Orange County, en español e inglés. Portada con un comal y una ruleta que elige tu pupusa, los siete sabores, dónde encontrarlos cada día y un formulario de catering que prepara el mensaje para Instagram.">
+<meta name="description" content="Pupusas salvadoreñas hechas a mano en pop-ups, festivales y fiestas por LA y Orange County. Catering y pedidos por Instagram: @doritas_pupusas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: orgullo de familia salvadoreña, mamá en el comal e hija al teléfono; directo y alegre
+   IDEA: la pizarra negra con letras doradas que ya usan en su carta, y el comal donde gira la pupusa
+   PICTURE: un comal visto desde arriba con siete pupusas: tocas y la ruleta elige la tuya
+   COLOUR and TYPE: negro pizarra y dorado (su marca), azul bandera como detalle; Anton (letrero) + DM Sans
+   LAYOUT: apartados en un archivo, franjas negro/crema, barra fija Escribir / Dónde estamos hoy */
+:root{color-scheme:light dark;--bg:light-dark(#f6f0e4,#0e0d0b);--card:light-dark(#fffaf0,#1a1814);--ink:light-dark(#1a1712,#f4ecdc);--soft:light-dark(#6c6152,#b6aa95);--line:light-dark(#e4d7bf,#34302a);--gold:#e8b931;--act:light-dark(#141210,#e8b931);--onact:light-dark(#f4d06a,#141210);--blue:#1f5fb4;--sh:0 1px 2px rgba(30,20,5,.06),0 10px 26px rgba(30,20,5,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.02;letter-spacing:.005em;text-wrap:balance;margin:0;text-transform:uppercase}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto}.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--act);color:var(--onact);font:800 16px "DM Sans",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s;white-space:nowrap}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}
+.btn>svg{width:18px;height:18px;flex:none}.btn:active,.tap:active{transform:scale(.95)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="i-msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-spin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></symbol>
+</svg>
+
+<style>
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);max-width:1200px;margin:0 auto}
+.brand{text-decoration:none;line-height:1}.brand b{font:400 24px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}.brand b i{font-style:normal;color:var(--gold)}.brand small{display:block;font:700 12px "DM Sans",system-ui,sans-serif;color:var(--soft);margin-top:4px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;border:0;background:none;font:700 16px "DM Sans",system-ui,sans-serif;color:var(--soft);padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer}
+nav button[aria-current=true]{color:var(--ink);background:var(--card);box-shadow:var(--sh)}
+.hc{display:flex;gap:8px;align-items:center}.hc .btn{min-height:42px;padding:0 16px}
+.lang{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:800 14px "DM Sans",system-ui,sans-serif;min-height:42px;min-width:48px;cursor:pointer}
+@media(max-width:860px){.top{flex-wrap:wrap;row-gap:4px}nav{order:3;width:calc(100% + 2*max(5vw,18px));margin:0 calc(-1*max(5vw,18px));padding:0 max(5vw,18px)}.hc{margin-left:auto}.hc .ig span{display:none}}
+</style>
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio"><b>Dorita's <i>Pupusas</i></b><small data-es="Pupusas y antojitos · LA y OC" data-en="Pupusas &amp; antojitos · LA &amp; OC">Pupusas y antojitos · LA y OC</small></a>
+  <nav id="nav">
+   <button data-go="inicio" data-es="Inicio" data-en="Home">Inicio</button>
+   <button data-go="pupusas" data-es="Pupusas" data-en="Pupusas">Pupusas</button>
+   <button data-go="donde" data-es="¿Dónde estamos hoy?" data-en="Where are we today?">¿Dónde estamos hoy?</button>
+   <button data-go="catering" data-es="Catering y fiestas" data-en="Catering &amp; parties">Catering y fiestas</button>
+  </nav>
+  <div class="hc">
+   <a class="btn ig tap" href="https://www.instagram.com/doritas_pupusas/"><svg><use href="#i-ig"/></svg><span>@doritas_pupusas</span></a>
+   <button class="lang tap" id="lang" aria-label="English / Español">EN</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(46px,7.4vw,96px)}
+.hero h1 span{display:block;color:var(--gold);-webkit-text-stroke:0}
+.hero .lead{font-size:19px;color:var(--soft);max-width:40ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags span{font:800 13px "DM Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;background:var(--card);border-radius:999px;padding:8px 14px;box-shadow:var(--sh)}
+.comal{position:relative}
+.comal svg.plate{display:block;width:100%;height:auto}
+.wheel{transform-origin:250px 250px;transition:transform 2.6s cubic-bezier(.17,.84,.24,1)}
+.pick{position:relative;margin:-34px auto 0;background:var(--ink);color:var(--bg);border-radius:16px;padding:12px 18px;text-align:center;box-shadow:var(--sh);width:min(92%,380px)}
+.pick b{display:block;font:400 24px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--gold)}
+.pick span{font-size:14px;opacity:.85}
+.spin{margin-top:18px;display:flex;justify-content:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.comal{order:-1;margin-bottom:30px}}
+</style>
+<section class="page band hero" id="p-inicio">
+ <div class="wrap">
+  <div>
+   <h1 data-html-es="Pupusas de mamá, <span>donde estés</span>" data-html-en="Mom's pupusas, <span>wherever you are</span>">Pupusas de mamá, <span>donde estés</span></h1>
+   <p class="lead" data-es="Pupusas salvadoreñas hechas a mano en el comal. Nos movemos por Los Ángeles, Orange County y todo lo que hay en medio: pop-ups, festivales y fiestas." data-en="Salvadoran pupusas, handmade on the comal. We move around Los Angeles, Orange County and everywhere in between: pop-ups, festivals and parties.">Pupusas salvadoreñas hechas a mano en el comal. Nos movemos por Los Ángeles, Orange County y todo lo que hay en medio: pop-ups, festivales y fiestas.</p>
+   <div class="cta">
+    <button class="btn tap" data-go="donde"><svg><use href="#i-pin"/></svg><span data-es="¿Dónde estamos hoy?" data-en="Where are we today?">¿Dónde estamos hoy?</span></button>
+    <button class="btn line tap" data-go="catering" data-es="Llévanos a tu fiesta" data-en="Book us for your party">Llévanos a tu fiesta</button>
+   </div>
+   <div class="tags"><span>Pop-ups</span><span>Catering</span><span data-es="Festivales" data-en="Festivals">Festivales</span><span data-es="Fiestas" data-en="Parties">Fiestas</span></div>
+  </div>
+  <div class="comal">
+   <svg class="plate" viewBox="0 0 500 500" aria-hidden="true">
+    <defs>
+     <radialGradient id="iron" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#4a4640"/><stop offset="1" stop-color="#1d1b18"/></radialGradient>
+     <radialGradient id="pup" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f8e1a6"/><stop offset=".75" stop-color="#e5bb6b"/><stop offset="1" stop-color="#b8843f"/></radialGradient>
+    </defs>
+    <circle cx="250" cy="262" r="232" fill="#000" opacity=".25"/>
+    <circle cx="250" cy="250" r="232" fill="#121110"/>
+    <circle cx="250" cy="250" r="214" fill="url(#iron)"/>
+    <circle cx="250" cy="250" r="214" fill="none" stroke="#e8b931" stroke-width="3" opacity=".5"/>
+    <g class="wheel" id="wheel"></g>
+    <circle cx="250" cy="250" r="44" fill="#121110"/><text x="250" y="258" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="22" fill="#e8b931">DORITA'S</text>
+    <path d="M250 8l12 22h-24Z" fill="#e8b931"/>
+   </svg>
+   <div class="pick" aria-live="polite"><b id="pickName"></b><span id="pickDesc"></span></div>
+   <div class="spin"><button class="btn tap" id="spin"><svg><use href="#i-spin"/></svg><span data-es="¿Cuál pido? Gira el comal" data-en="Which one? Spin the comal">¿Cuál pido? Gira el comal</span></button></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.board{background:#121110;color:#f4ecdc}
+.board .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
+.board h2{font-size:clamp(40px,6vw,76px);color:var(--gold);border-bottom:3px solid var(--gold);padding-bottom:10px;display:inline-block}
+.board .note{color:#b6aa95;margin:18px 0 0;max-width:36ch}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px dashed #3a352d}
+.list li i{font:400 20px Anton,Impact,sans-serif;color:var(--gold);font-style:normal;min-width:1.6em}
+.list b{display:block;font:400 clamp(22px,2.4vw,28px)/1.1 Anton,Impact,sans-serif;text-transform:uppercase;color:#f4d06a}
+.list span{color:#b6aa95;font-size:15px}
+@media(max-width:860px){.board .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band board only-home">
+ <div class="wrap">
+  <div>
+   <h2>Pupusas</h2>
+   <p class="note" data-es="Siete sabores, todos hechos al momento con su curtido y su salsa. Pregunta por los antojitos del día." data-en="Seven flavors, all made to order with curtido and salsa. Ask about the day’s antojitos.">Siete sabores, todos hechos al momento con su curtido y su salsa. Pregunta por los antojitos del día.</p>
+  </div>
+  <ol class="list" id="list1"></ol>
+ </div>
+</section>
+
+<style>
+.page h2.big{font-size:clamp(40px,6vw,72px)}
+.flav{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:28px}
+.fv{background:var(--card);border-radius:18px;padding:20px;box-shadow:var(--sh);display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center}
+.fv svg{width:64px;height:64px}
+.fv b{display:block;font:400 22px/1.1 Anton,Impact,sans-serif;text-transform:uppercase}
+.fv span{color:var(--soft);font-size:15px}
+.pnote{color:var(--soft);font-size:15px;margin-top:22px}
+</style>
+<section class="page band" id="p-pupusas" hidden>
+ <div class="wrap">
+  <h2 class="big" data-es="Los sabores" data-en="The flavors">Los sabores</h2>
+  <p style="color:var(--soft);max-width:50ch;margin:12px 0 0" data-es="Hechas a mano en el comal, con curtido y salsa. Precios en el puesto o en nuestras historias destacadas de Instagram." data-en="Handmade on the comal, with curtido and salsa. Prices at the stand or in our Instagram story highlights.">Hechas a mano en el comal, con curtido y salsa. Precios en el puesto o en nuestras historias destacadas de Instagram.</p>
+  <div class="flav" id="flav"></div>
+  <p class="pnote" data-es="¿Algún antojito más? Pregúntanos por mensaje: cambiamos según el evento." data-en="Looking for other antojitos? Message us: it depends on the event.">¿Algún antojito más? Pregúntanos por mensaje: cambiamos según el evento.</p>
+ </div>
+</section>
+
+<style>
+.today{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:start}
+.steps{counter-reset:s;display:grid;gap:12px;margin:26px 0}
+.st{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:center;background:var(--card);border-radius:16px;padding:16px;box-shadow:var(--sh)}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--gold);font:400 22px Anton,Impact,sans-serif}
+.st b{display:block}.st span{color:var(--soft);font-size:15px}
+.been h3{font-size:26px;margin-bottom:12px}
+.spot{padding:14px 0;border-bottom:1px solid var(--line)}
+.spot b{display:block}.spot span{color:var(--soft);font-size:15px}
+.spot a{color:var(--blue);font-weight:700;font-size:15px}
+.map{margin-top:18px;border-radius:18px;background:#121110;aspect-ratio:4/3;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:860px){.today{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-donde" hidden>
+ <div class="wrap today">
+  <div>
+   <h2 class="big" data-es="¿Dónde estamos hoy?" data-en="Where are we today?">¿Dónde estamos hoy?</h2>
+   <p style="color:var(--soft);max-width:46ch;margin:12px 0 0" data-es="Cambiamos de sitio según el día. La ubicación de hoy siempre está en nuestras historias de Instagram." data-en="We move around depending on the day. Today’s spot is always in our Instagram stories.">Cambiamos de sitio según el día. La ubicación de hoy siempre está en nuestras historias de Instagram.</p>
+   <div class="steps">
+    <div class="st"><div><b data-es="Abre nuestras historias" data-en="Open our stories">Abre nuestras historias</b><span data-es="Ahí publicamos la dirección y la hora del día." data-en="That’s where we post the day’s address and hours.">Ahí publicamos la dirección y la hora del día.</span></div></div>
+    <div class="st"><div><b data-es="Mira el destacado de precios" data-en="Check the prices highlight">Mira el destacado de precios</b><span data-es="Y el de forma de pago, para que llegues listo." data-en="And the payment one, so you come ready.">Y el de forma de pago, para que llegues listo.</span></div></div>
+    <div class="st"><div><b data-es="Ven con hambre" data-en="Come hungry">Ven con hambre</b><span data-es="Las pupusas salen del comal al momento." data-en="Pupusas come straight off the comal.">Las pupusas salen del comal al momento.</span></div></div>
+   </div>
+   <div class="cta">
+    <a class="btn tap" href="https://www.instagram.com/stories/doritas_pupusas/"><svg><use href="#i-ig"/></svg><span data-es="Ver la ubicación de hoy" data-en="See today’s location">Ver la ubicación de hoy</span></a>
+    <a class="btn line tap" href="https://www.tiktok.com/@doritas_pupusas">TikTok</a>
+   </div>
+  </div>
+  <div class="been">
+   <h3 data-es="Donde nos han encontrado" data-en="Where you’ve found us">Donde nos han encontrado</h3>
+   <div id="spots"></div>
+   <div class="map" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+     <path d="M0 240 Q120 200 200 230 T400 200 V300 H0Z" fill="#1f5fb4" opacity=".35"/>
+     <g stroke="#34302a" stroke-width="6" fill="none"><path d="M40 0 L120 300"/><path d="M0 120 H400"/><path d="M260 0 L330 300"/></g>
+     <g font-family="Anton,Impact,sans-serif" font-size="18" fill="#f4ecdc"><text x="60" y="90">LOS ANGELES</text><text x="230" y="190">ORANGE COUNTY</text></g>
+     <g fill="#e8b931"><circle cx="110" cy="105" r="9"/><circle cx="270" cy="160" r="9"/><circle cx="300" cy="140" r="9"/></g>
+     <path d="M110 105 Q200 90 270 160 Q285 150 300 140" fill="none" stroke="#e8b931" stroke-width="2" stroke-dasharray="6 6"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.cat .lead{color:var(--soft);font-size:19px;margin:16px 0 0;max-width:42ch}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.types div{background:var(--card);border-radius:14px;padding:14px 16px;box-shadow:var(--sh)}
+.types b{display:block;font:400 20px Anton,Impact,sans-serif;text-transform:uppercase}.types span{font-size:14px;color:var(--soft)}
+.form{background:#121110;color:#f4ecdc;border-radius:22px;padding:clamp(20px,3vw,32px)}
+.form label{display:block;font-weight:800;font-size:15px;margin:0 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.opt{border:2px solid #3a352d;background:transparent;color:#f4ecdc;border-radius:999px;min-height:44px;padding:0 16px;font:700 15px "DM Sans",system-ui,sans-serif;cursor:pointer}
+.opt[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#141210}
+.preview{background:#1f1c18;border-radius:14px;padding:14px 16px;font-size:15px;white-space:pre-wrap;color:#d8ccb6;margin:6px 0 16px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.form .btn{background:var(--gold);color:#141210}.form .btn.line{background:transparent;color:#f4ecdc}
+.msg{font-size:14px;color:#b6aa95;margin-top:10px;min-height:1.2em}
+@media(max-width:860px){.cat{grid-template-columns:1fr}.acts{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-catering" hidden>
+ <div class="wrap cat">
+  <div>
+   <h2 class="big" data-es="Pupusas para tu fiesta" data-en="Pupusas for your party">Pupusas para tu fiesta</h2>
+   <p class="lead" data-es="Llevamos el comal a tu cumpleaños, boda, evento de trabajo o festival. Cuéntanos lo básico y te preparamos el mensaje para mandarlo por Instagram." data-en="We bring the comal to your birthday, wedding, work event or festival. Tell us the basics and we’ll write the Instagram message for you.">Llevamos el comal a tu cumpleaños, boda, evento de trabajo o festival. Cuéntanos lo básico y te preparamos el mensaje para mandarlo por Instagram.</p>
+   <div class="types">
+    <div><b>Pop-ups</b><span data-es="En tu negocio o mercado" data-en="At your shop or market">En tu negocio o mercado</span></div>
+    <div><b>Catering</b><span data-es="Para eventos y oficinas" data-en="Events and offices">Para eventos y oficinas</span></div>
+    <div><b data-es="Festivales" data-en="Festivals">Festivales</b><span data-es="Como el Festival Centroamericano" data-en="Like the Central American Festival">Como el Festival Centroamericano</span></div>
+    <div><b data-es="Fiestas" data-en="Parties">Fiestas</b><span data-es="Cumpleaños, bodas, bautizos" data-en="Birthdays, weddings, baptisms">Cumpleaños, bodas, bautizos</span></div>
+   </div>
+  </div>
+  <div class="form">
+   <label data-es="¿Qué evento es?" data-en="What’s the event?">¿Qué evento es?</label><div class="opts" data-q="ev"></div>
+   <label data-es="¿Cuántas personas?" data-en="How many people?">¿Cuántas personas?</label><div class="opts" data-q="pp"></div>
+   <label data-es="¿Dónde?" data-en="Where?">¿Dónde?</label><div class="opts" data-q="wh"></div>
+   <label data-es="Tu mensaje" data-en="Your message">Tu mensaje</label>
+   <div class="preview" id="prev"></div>
+   <div class="acts">
+    <button class="btn tap" id="cpy"><svg><use href="#i-copy"/></svg><span data-es="Copiar mensaje" data-en="Copy message">Copiar mensaje</span></button>
+    <a class="btn line tap" href="https://ig.me/m/doritas_pupusas"><svg><use href="#i-msg"/></svg><span data-es="Abrir Instagram" data-en="Open Instagram">Abrir Instagram</span></a>
+   </div>
+   <div class="msg" id="msg"></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:#0b0a09;color:#a99e8a;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 30px}
+footer b{font:400 24px Anton,Impact,sans-serif;text-transform:uppercase;color:#f4ecdc}footer b i{font-style:normal;color:var(--gold)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;padding:0 10px}
+@media(max-width:760px){.bar{display:flex}body{padding-bottom:78px}}
+</style>
+<footer class="band"><div class="wrap"><div><b>Dorita's <i>Pupusas</i></b><br><span data-es="Página llevada por la hija" data-en="Page managed by her daughter">Página llevada por la hija</span> · LA · OC</div><div><a href="https://www.instagram.com/doritas_pupusas/">@doritas_pupusas</a><br><a href="https://www.tiktok.com/@doritas_pupusas">TikTok</a></div></div></footer>
+<div class="bar">
+ <button class="btn tap" data-go="donde"><svg><use href="#i-pin"/></svg><span data-es="Hoy" data-en="Today">Hoy</span></button>
+ <a class="btn line tap" href="https://ig.me/m/doritas_pupusas"><svg><use href="#i-msg"/></svg><span data-es="Escribir" data-en="Message">Escribir</span></a>
+</div>
+
+<script>
+{
+let L='es';const T=(a,b)=>L==='es'?a:b;const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Sabores: los de su carta publicada en Instagram */
+const F=[
+ ['Revueltas','Pork, bean & cheese','Chicharrón, frijol y queso, todo junto.','Pork, beans and cheese, all together.','#8c4a1f'],
+ ['Frijol con queso','Bean & cheese','Frijol y queso derretido.','Beans and melted cheese.','#5a2d1a'],
+ ['Queso','Cheese','Solo queso, bien derretido.','Just cheese, nice and melty.','#f3e2b0'],
+ ['Loroco con queso','Loroco flower & cheese','La flor salvadoreña con queso.','The Salvadoran flower bud with cheese.','#5f8a3a'],
+ ['Chicharrón con queso','Pork & cheese','Chicharrón y queso.','Pork and cheese.','#a8552a'],
+ ['Calabaza con queso','Squash & cheese','Calabaza y queso.','Squash and cheese.','#d9a03a'],
+ ['Espinaca con queso','Spinach & cheese','Espinaca y queso.','Spinach and cheese.','#3f7a3a']];
+/* Lugares donde han estado (publicados en su Instagram) */
+const SPOTS=[
+ ['Festival Centroamericano','Central American Festival','536 S Lafayette Park Pl, Los Angeles','17–18 oct 2026','Oct 17–18, 2026','https://www.google.com/maps/search/?api=1&query=536+S+Lafayette+Park+Pl+Los+Angeles+CA+90057'],
+ ['Anaheim','Anaheim','760 N Brookhurst St, Anaheim','13 oct 2026','Oct 13, 2026','https://www.google.com/maps/search/?api=1&query=760+N+Brookhurst+St+Anaheim+CA+92801'],
+ ['Fullerton','Fullerton','Orange County','','','']];
+const PUP=(c,s=64)=>`<svg viewBox="0 0 64 64" width="${s}" height="${s}" aria-hidden="true"><circle cx="32" cy="34" r="26" fill="#000" opacity=".15"/><circle cx="32" cy="32" r="26" fill="#ecc57a"/><circle cx="32" cy="32" r="16" fill="${c}" opacity=".55"/><g fill="#9c6a2e" opacity=".6"><circle cx="20" cy="24" r="3"/><circle cx="42" cy="40" r="2.5"/><circle cx="40" cy="22" r="2"/></g></svg>`;
+function wheel(){const n=F.length;let s='';F.forEach((f,i)=>{const a=i/n*Math.PI*2-Math.PI/2,x=250+Math.cos(a)*138,y=250+Math.sin(a)*138;
+ s+=`<g transform="translate(${x} ${y})"><circle r="56" fill="#000" opacity=".3" cy="4"/><circle r="54" fill="url(#pup)"/><circle r="30" fill="${f[4]}" opacity=".5"/><g fill="#9c6a2e" opacity=".55"><circle cx="-18" cy="-14" r="5"/><circle cx="20" cy="16" r="4"/><circle cx="14" cy="-22" r="3"/></g></g>`});
+  $('#wheel').innerHTML=s}
+let idx=0,rot=0;
+function showPick(){const f=F[idx];$('#pickName').textContent=f[0];$('#pickDesc').textContent=T(f[2],f[3])}
+$('#spin').onclick=()=>{const n=F.length;const next=Math.floor(Math.random()*n);const turns=3+Math.floor(Math.random()*2);
+ rot+= turns*360 + ((idx-next+n)%n)*(360/n);idx=next;$('#wheel').style.transform=`rotate(${rot}deg)`;
+ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;$('#pickName').textContent='…';$('#pickDesc').textContent='';setTimeout(showPick,reduce?0:2600)};
+function lists(){
+ $('#list1').innerHTML=F.map((f,i)=>`<li><i>${String(i+1).padStart(2,'0')}</i><div><b>${esc(f[0])}</b><span>${esc(T(f[2],f[3]))}</span></div></li>`).join('');
+ $('#flav').innerHTML=F.map(f=>`<div class="fv">${PUP(f[4])}<div><b>${esc(f[0])}</b><span>${esc(L==='es'?f[2]:f[1])}</span></div></div>`).join('');
+ $('#spots').innerHTML=SPOTS.map(s=>`<div class="spot"><b>${esc(T(s[0],s[1]))}</b><span>${esc(s[2])}${s[3]?' · '+esc(T(s[3],s[4])):''}</span>${s[5]?`<br><a href="${s[5]}">${T('Ver en el mapa','View on map')}</a>`:''}</div>`).join('');
+}
+const Q={ev:[['Cumpleaños','Birthday'],['Boda','Wedding'],['Evento de trabajo','Work event'],['Pop-up o festival','Pop-up or festival']],pp:[['Menos de 50','Under 50'],['50–100','50–100'],['Más de 100','Over 100']],wh:[['Los Ángeles','Los Angeles'],['Orange County','Orange County'],['Otro sitio','Somewhere else']]};
+const A={ev:0,pp:0,wh:0};
+function form(){document.querySelectorAll('.opts').forEach(o=>{const q=o.dataset.q;o.innerHTML=Q[q].map((x,i)=>`<button class="opt tap" data-i="${i}" aria-pressed="${A[q]===i}">${esc(T(x[0],x[1]))}</button>`).join('');
+ o.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{A[q]=+b.dataset.i;form()})});$('#prev').textContent=msgText()}
+const msgText=()=>T(`Hola Dorita's, me interesa contratarlos para: ${Q.ev[A.ev][0].toLowerCase()}, ${Q.pp[A.pp][0].toLowerCase()} personas, en ${Q.wh[A.wh][0]}. ¿Qué fechas tienen y cuánto sería? Gracias.`,`Hi Dorita’s, I’d like to book you for a ${Q.ev[A.ev][1].toLowerCase()}, ${Q.pp[A.pp][1].toLowerCase()} people, in ${Q.wh[A.wh][1]}. What dates do you have and what would it cost? Thanks!`);
+$('#cpy').onclick=async()=>{try{await navigator.clipboard.writeText(msgText());$('#msg').textContent=T('Copiado. Ábrelo en Instagram y pégalo.','Copied. Open Instagram and paste it.')}catch(e){$('#msg').textContent=T('No se pudo copiar. Mantén pulsado el texto para copiarlo.','Couldn’t copy. Press and hold the text to copy it.')}};
+let page='inicio';const P=['inicio','pupusas','donde','catering'];
+function draw(){lists();form();showPick()}
+function go(p){page=p;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!=='p-'+p);
+ document.querySelectorAll('.only-home').forEach(s=>s.hidden=p!=='inicio');
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===p));
+ if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);draw();scrollTo(0,0)}
+function lang(){document.documentElement.lang=L;
+ document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[L]);
+ document.querySelectorAll('[data-html-es]').forEach(e=>e.innerHTML=L==='es'?e.dataset.htmlEs:e.dataset.htmlEn);
+ $('#lang').textContent=L==='es'?'EN':'ES';$('#msg').textContent='';draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('#lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(P.includes(h)&&h!==page)go(h)});
+wheel();const h0=location.hash.slice(1);go(P.includes(h0)?h0:'inicio');
+}
+</script>
+</body>
+</html>
