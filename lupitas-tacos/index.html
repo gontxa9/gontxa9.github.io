@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lupita's Tacos · Lincoln Blvd, Venice</title>
+<meta name="claude:search" content="Web de un puesto de tacos nocturno en Venice, Los Ángeles, en español e inglés. Portada con el puesto de noche y sus luces que se encienden cuando está abierto, cuenta atrás hasta la siguiente apertura, carta por relleno y formato, domingos de pollo asado, formulario de catering que prepara el mensaje para Instagram y cómo llegar.">
+<meta name="description" content="Tacos, burritos, platos y quesadillas con tortilla hecha a mano: pescado, calamar, camarón, asada y pollo. 1600 Lincoln Blvd, Venice. Catering por Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: noche de viernes, calle, familia, música; cálido y con prisa por comer
+   IDEA: el puesto de noche con su cadena de foquitos: se encienden solo cuando Lupita's está abierto
+   PICTURE: el toldo, el comal humeando y Lincoln Blvd de noche
+   COLOUR and TYPE: noche azul tinta, luz de foco ámbar, naranja brasa (solo acción); Shrikhand (letrero pintado) + Manrope
+   LAYOUT: apartados en un archivo, cuenta atrás grande, carta como matriz relleno × formato, catering que arma el mensaje */
+:root{color-scheme:dark;--bg:#0f1320;--bg2:#161b2c;--card:#1b2134;--ink:#f6efe3;--soft:#b9b2a6;--line:#2c3350;--act:#ff8a3d;--onact:#1d0d02;--glow:#ffd27a;--sea:#6fd3c7;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35)}
+:root[data-theme=light]{color-scheme:light;--bg:#fbf4e8;--bg2:#f4ead8;--card:#fffaf1;--ink:#1d1a24;--soft:#6a6258;--line:#e5d8c2;--act:#c9530b;--onact:#fff;--glow:#e8a21a;--sh:0 1px 2px rgba(40,20,5,.06),0 10px 26px rgba(40,20,5,.08)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto}.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--act);color:var(--onact);font:800 16px Manrope,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s;white-space:nowrap}
+.btn.line{background:transparent;color:var(--act);box-shadow:inset 0 0 0 2px var(--act)}
+.btn svg{width:18px;height:18px;flex:none}.btn:active,.tap:active{transform:scale(.95)}
+:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4Z"/></symbol>
+</svg>
+
+<style>
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);max-width:1200px;margin:0 auto}
+.brand{text-decoration:none;line-height:1}.brand b{font:400 24px Shrikhand,Georgia,serif;color:var(--glow)}.brand small{display:block;font:700 12px Manrope,system-ui,sans-serif;color:var(--soft);margin-top:4px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;border:0;background:none;font:700 16px Manrope,system-ui,sans-serif;color:var(--soft);padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer}
+nav button[aria-current=true]{color:var(--ink);background:var(--card)}
+.hc{display:flex;gap:8px;align-items:center}.hc .btn{min-height:42px;padding:0 16px}
+.lang{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:800 14px Manrope,system-ui,sans-serif;min-height:42px;min-width:48px;cursor:pointer}
+@media(max-width:860px){.top{flex-wrap:wrap;row-gap:4px}nav{order:3;width:calc(100% + 2*max(5vw,18px));margin:0 calc(-1*max(5vw,18px));padding:0 max(5vw,18px)}.hc{margin-left:auto}.hc .ig span{display:none}}
+</style>
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio"><b>Lupita's Tacos</b><small>Lincoln Blvd · Venice</small></a>
+  <nav id="nav">
+   <button data-go="inicio" data-es="Inicio" data-en="Home">Inicio</button>
+   <button data-go="carta" data-es="Carta" data-en="Menu">Carta</button>
+   <button data-go="domingos" data-es="Domingos" data-en="Sundays">Domingos</button>
+   <button data-go="catering" data-es="Catering" data-en="Catering">Catering</button>
+   <button data-go="donde" data-es="Dónde" data-en="Where">Dónde</button>
+  </nav>
+  <div class="hc">
+   <a class="btn line ig tap" href="https://www.instagram.com/lupitas_tacos2020/"><svg><use href="#i-ig"/></svg><span>@lupitas_tacos2020</span></a>
+   <button class="lang tap" id="lang" aria-label="English / Español">EN</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<style>
+.hero{position:relative;padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px)}
+.hero h1 span{color:var(--glow)}
+.hero .lead{font-size:19px;color:var(--soft);max-width:40ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.clock{margin-top:28px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.state{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;padding:8px 14px;border-radius:999px;background:var(--card)}
+.state i{width:10px;height:10px;border-radius:50%;background:#7b7f90}.state.on i{background:#4be08a;box-shadow:0 0 12px #4be08a}
+.count{display:flex;gap:10px}
+.count div{background:var(--card);border-radius:12px;padding:8px 12px;text-align:center;min-width:62px}
+.count b{display:block;font:400 26px/1 Shrikhand,Georgia,serif;color:var(--glow)}.count span{font-size:12px;color:var(--soft)}
+.stand svg{display:block;width:100%;height:auto}
+.bulb{transition:fill .6s,filter .6s;fill:#3a3f55}
+.lit .bulb{fill:var(--glow);filter:drop-shadow(0 0 6px var(--glow))}
+.lit .bulb:nth-child(odd){animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.6}}
+.smoke path{animation:rise 3.5s ease-in-out infinite;opacity:0}.smoke path:nth-child(2){animation-delay:1.2s}.smoke path:nth-child(3){animation-delay:2.3s}
+@keyframes rise{0%{transform:translateY(10px);opacity:0}40%{opacity:.5}100%{transform:translateY(-34px);opacity:0}}
+.street{height:clamp(30px,5vw,56px);background:linear-gradient(#0a0d16,#0a0d16) top/100% 70% no-repeat,repeating-linear-gradient(90deg,var(--glow) 0 60px,transparent 60px 120px) 0 78%/100% 4px no-repeat,#0a0d16}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stand{order:-1}}
+</style>
+<section class="page band hero" id="p-inicio">
+ <div class="wrap">
+  <div>
+   <h1 data-html-es="Tortilla hecha a mano, <span>viernes de noche</span> en Lincoln" data-html-en="Handmade tortillas, <span>Friday nights</span> on Lincoln">Tortilla hecha a mano, <span>viernes de noche</span> en Lincoln</h1>
+   <p class="lead" data-es="Tacos, burritos, platos y quesadillas de pescado, calamar, camarón, asada y pollo. Un puesto de familia en Venice, con música y la tortilla saliendo del comal." data-en="Tacos, burritos, plates and quesadillas with fish, calamari, shrimp, steak and chicken. A family stand in Venice, with music and tortillas straight off the comal.">Tacos, burritos, platos y quesadillas de pescado, calamar, camarón, asada y pollo. Un puesto de familia en Venice, con música y la tortilla saliendo del comal.</p>
+   <div class="cta">
+    <button class="btn tap" data-go="carta" data-es="Ver la carta" data-en="See the menu">Ver la carta</button>
+    <button class="btn line tap" data-go="donde" data-es="Cómo llegar" data-en="Directions">Cómo llegar</button>
+   </div>
+   <div class="clock">
+    <span class="state" id="state"><i></i><b></b></span>
+    <div class="count" id="count" aria-live="polite"></div>
+   </div>
+  </div>
+  <div class="stand" id="stand" aria-hidden="true">
+   <svg viewBox="0 0 560 420">
+    <defs>
+     <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+     <pattern id="aw" width="56" height="10" patternUnits="userSpaceOnUse"><rect width="28" height="10" fill="#e5532f"/><rect x="28" width="28" height="10" fill="#f6efe3"/></pattern>
+    </defs>
+    <ellipse cx="280" cy="236" rx="260" ry="200" fill="url(#halo)"/>
+    <path d="M20 70 Q140 110 280 82 T540 70" fill="none" stroke="#2c3350" stroke-width="2"/>
+    <g id="bulbs"></g>
+    <path d="M90 150h380l-24-48H114Z" fill="url(#aw)"/>
+    <path d="M90 150h380" stroke="#0a0d16" stroke-width="4"/>
+    <g fill="#e5532f"><path d="M90 150q19 22 38 0"/><path d="M128 150q19 22 38 0"/><path d="M166 150q19 22 38 0"/><path d="M204 150q19 22 38 0"/><path d="M242 150q19 22 38 0"/><path d="M280 150q19 22 38 0"/><path d="M318 150q19 22 38 0"/><path d="M356 150q19 22 38 0"/><path d="M394 150q19 22 38 0"/><path d="M432 150q19 22 38 0"/></g>
+    <path d="M112 150v220M448 150v220" stroke="#3b425e" stroke-width="8"/>
+    <rect x="100" y="270" width="360" height="24" rx="4" fill="#d8cdbb"/>
+    <rect x="110" y="294" width="340" height="80" fill="#262c44"/>
+    <text x="280" y="342" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="30" fill="#ffd27a">Lupita's</text>
+    <ellipse cx="200" cy="262" rx="62" ry="12" fill="#111"/>
+    <ellipse cx="200" cy="258" rx="56" ry="9" fill="#3a3a3a"/>
+    <g fill="#efd7a3"><ellipse cx="180" cy="255" rx="18" ry="5"/><ellipse cx="216" cy="256" rx="18" ry="5"/></g>
+    <g class="smoke" fill="none" stroke="#f6efe3" stroke-width="4" stroke-linecap="round"><path d="M180 240q-7-12 0-24t0-24"/><path d="M200 240q7-12 0-24t0-24"/><path d="M220 240q-7-12 0-24t0-24"/></g>
+    <g transform="translate(330 232)"><rect x="-26" y="0" width="22" height="34" rx="4" fill="#f5a524"/><rect x="6" y="6" width="22" height="28" rx="4" fill="#6fd3c7"/><rect x="38" y="2" width="22" height="32" rx="4" fill="#e5532f"/></g>
+    <rect x="0" y="374" width="560" height="46" fill="#0a0d16"/>
+   </svg>
+  </div>
+ </div>
+</section>
+<div class="street only-home" aria-hidden="true"></div>
+
+<style>
+.pick{background:var(--bg2)}
+.pick h2{font-size:clamp(30px,4vw,46px)}
+.pick .sub{color:var(--soft);margin:12px 0 26px;max-width:52ch}
+.fills{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.fill{border:0;background:var(--card);color:var(--ink);border-radius:16px;padding:16px 10px;cursor:pointer;font:700 15px Manrope,system-ui,sans-serif;display:grid;gap:8px;justify-items:center;transition:transform .3s,box-shadow .3s}
+.fill svg{width:44px;height:44px}
+.fill[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--glow)}
+.say{margin-top:22px;font-size:clamp(20px,2.4vw,26px);font-weight:800;max-width:60ch;min-height:2.6em}
+.say em{font-style:normal;color:var(--glow)}
+@media(max-width:760px){.fills{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="band pick only-home">
+ <div class="wrap">
+  <h2 data-es="¿De qué lo quieres hoy?" data-en="What are you having tonight?">¿De qué lo quieres hoy?</h2>
+  <p class="sub" data-es="Elige el relleno y te decimos cómo pedirlo." data-en="Pick a filling and we’ll tell you how to order it.">Elige el relleno y te decimos cómo pedirlo.</p>
+  <div class="fills" id="fills"></div>
+  <p class="say" id="say" aria-live="polite"></p>
+ </div>
+</section>
+
+<style>
+.page h2.big{font-size:clamp(34px,5vw,58px)}
+.matrix{margin-top:28px;overflow-x:auto;border-radius:18px;background:var(--card);box-shadow:var(--sh)}
+.matrix table{width:100%;border-collapse:collapse;min-width:620px}
+.matrix th,.matrix td{padding:16px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.matrix thead th{font:400 18px Shrikhand,Georgia,serif;color:var(--glow)}
+.matrix tbody th{text-align:left;font-weight:800;font-size:17px;white-space:nowrap}
+.matrix td{color:var(--soft);font-size:14px}
+.matrix td b{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--glow);vertical-align:middle}
+.matrix tr:last-child th,.matrix tr:last-child td{border-bottom:0}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.notes div{background:var(--card);border-radius:16px;padding:18px}
+.notes b{display:block;margin-bottom:4px}.notes span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.notes{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-carta" hidden>
+ <div class="wrap">
+  <h2 class="big" data-es="La carta" data-en="The menu">La carta</h2>
+  <p style="color:var(--soft);max-width:54ch;margin:12px 0 0" data-es="Todo con tortilla hecha a mano. Elige el formato y el relleno. Precios en el puesto." data-en="Everything on handmade tortillas. Pick a style and a filling. Prices at the stand.">Todo con tortilla hecha a mano. Elige el formato y el relleno. Precios en el puesto.</p>
+  <div class="matrix"><table id="matrix"></table></div>
+  <div class="notes">
+   <div><b data-es="Pescado estilo Baja" data-en="Baja-style fish">Pescado estilo Baja</b><span data-es="Empanizado y frito al momento, o a la plancha." data-en="Battered and fried to order, or grilled.">Empanizado y frito al momento, o a la plancha.</span></div>
+   <div><b data-es="Opción vegetariana" data-en="Vegetarian option">Opción vegetariana</b><span data-es="Pregunte en el puesto qué hay esa noche." data-en="Ask at the stand what’s on that night.">Pregunte en el puesto qué hay esa noche.</span></div>
+   <div><b data-es="Para tomar" data-en="Drinks">Para tomar</b><span data-es="Bebida de mango y más. Pregunte." data-en="Mango drink and more. Just ask.">Bebida de mango y más. Pregunte.</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.sun{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.sun .lead{color:var(--soft);font-size:19px;margin:16px 0 24px;max-width:40ch}
+.sun svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.sun{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-domingos" hidden>
+ <div class="wrap sun">
+  <div>
+   <h2 class="big" data-es="Domingo de pollitos asados" data-en="Sunday rotisserie chicken">Domingo de pollitos asados</h2>
+   <p class="lead" data-es="Los domingos hay pollos asados y costillas recién hechas en Venice y Centinela. Avisamos cada semana en Instagram." data-en="On Sundays there’s rotisserie chicken and fresh ribs at Venice & Centinela. We post every week on Instagram.">Los domingos hay pollos asados y costillas recién hechas en Venice y Centinela. Avisamos cada semana en Instagram.</p>
+   <div class="cta">
+    <a class="btn tap" href="https://www.google.com/maps/dir/?api=1&destination=Venice+Blvd+and+Centinela+Ave+Los+Angeles+CA"><svg><use href="#i-pin"/></svg>Venice &amp; Centinela</a>
+    <a class="btn line tap" href="https://www.instagram.com/lupitas_tacos2020/"><svg><use href="#i-ig"/></svg><span data-es="Ver el aviso de esta semana" data-en="See this week’s post">Ver el aviso de esta semana</span></a>
+   </div>
+  </div>
+  <svg viewBox="0 0 400 300" aria-hidden="true">
+   <ellipse cx="200" cy="250" rx="170" ry="26" fill="#000" opacity=".3"/>
+   <ellipse cx="200" cy="236" rx="170" ry="34" fill="#d8cdbb"/>
+   <path d="M95 210q-10-90 100-100q120 0 110 100Z" fill="#b8651f"/>
+   <path d="M120 200q0-70 80-76q80 6 84 76Z" fill="#d98a35"/>
+   <path d="M150 150q30-20 70-6" stroke="#f3c27a" stroke-width="8" stroke-linecap="round" fill="none" opacity=".7"/>
+   <g fill="#8c3b16"><rect x="250" y="196" width="90" height="22" rx="10" transform="rotate(-8 295 207)"/><rect x="262" y="214" width="84" height="20" rx="10" transform="rotate(4 304 224)"/></g>
+   <g class="smoke" fill="none" stroke="#f6efe3" stroke-width="5" stroke-linecap="round"><path d="M170 110q-8-14 0-28t0-28"/><path d="M200 104q8-14 0-28t0-28"/><path d="M230 110q-8-14 0-28t0-28"/></g>
+  </svg>
+ </div>
+</section>
+
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.cat .lead{color:var(--soft);font-size:19px;margin:16px 0 0;max-width:42ch}
+.form{background:var(--card);border-radius:20px;padding:clamp(20px,3vw,32px);box-shadow:var(--sh)}
+.form label{display:block;font-weight:800;font-size:15px;margin:0 0 8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.opt{border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;min-height:44px;padding:0 16px;font:700 15px Manrope,system-ui,sans-serif;cursor:pointer}
+.opt[aria-pressed=true]{background:var(--glow);border-color:var(--glow);color:#1d1404}
+.preview{background:var(--bg);border-radius:14px;padding:14px 16px;font-size:15px;white-space:pre-wrap;color:var(--soft);margin:6px 0 16px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.msg{font-size:14px;color:var(--soft);margin-top:10px;min-height:1.2em}
+.proof{margin-top:22px;border-left:3px solid var(--glow);padding-left:14px;color:var(--soft);font-size:15px;max-width:44ch}
+@media(max-width:860px){.cat{grid-template-columns:1fr}.acts{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-catering" hidden>
+ <div class="wrap cat">
+  <div>
+   <h2 class="big" data-es="Llevamos el puesto a tu fiesta" data-en="We bring the stand to your party">Llevamos el puesto a tu fiesta</h2>
+   <p class="lead" data-es="Cumpleaños, fiestas de escuela, eventos de trabajo. Cocinamos ahí mismo, con tortilla hecha a mano. Elige lo básico y te preparamos el mensaje para mandarlo por Instagram." data-en="Birthdays, school parties, work events. We cook on site, with handmade tortillas. Pick the basics and we’ll write the Instagram message for you.">Cumpleaños, fiestas de escuela, eventos de trabajo. Cocinamos ahí mismo, con tortilla hecha a mano. Elige lo básico y te preparamos el mensaje para mandarlo por Instagram.</p>
+   <p class="proof" data-es="Ya lo han hecho: en Google, una mamá cuenta que contrataron a Lupita's para un cumpleaños de la clase de su hija." data-en="They’ve done it before: on Google, a parent says Lupita’s catered a birthday party for their daughter’s class.">Ya lo han hecho: en Google, una mamá cuenta que contrataron a Lupita's para un cumpleaños de la clase de su hija.</p>
+  </div>
+  <div class="form">
+   <label data-es="¿Qué celebras?" data-en="What’s the occasion?">¿Qué celebras?</label><div class="opts" data-q="ev"></div>
+   <label data-es="¿Cuántas personas?" data-en="How many people?">¿Cuántas personas?</label><div class="opts" data-q="pp"></div>
+   <label data-es="¿Cuándo?" data-en="When?">¿Cuándo?</label><div class="opts" data-q="wh"></div>
+   <label data-es="Tu mensaje" data-en="Your message">Tu mensaje</label>
+   <div class="preview" id="prev"></div>
+   <div class="acts">
+    <button class="btn tap" id="cpy"><svg><use href="#i-copy"/></svg><span data-es="Copiar mensaje" data-en="Copy message">Copiar mensaje</span></button>
+    <a class="btn line tap" href="https://ig.me/m/lupitas_tacos2020"><svg><use href="#i-msg"/></svg><span data-es="Abrir Instagram" data-en="Open Instagram">Abrir Instagram</span></a>
+   </div>
+   <div class="msg" id="msg"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.addr{font:400 clamp(26px,3vw,34px)/1.15 Shrikhand,Georgia,serif;margin:18px 0 8px}
+.where .soft{color:var(--soft);margin:0 0 22px}
+.sched{display:grid;gap:10px}
+.sched div{display:flex;justify-content:space-between;gap:12px;background:var(--card);border-radius:14px;padding:16px 18px}
+.sched div.today{box-shadow:inset 0 0 0 2px var(--glow)}
+.sched b{white-space:nowrap}.sched span{color:var(--soft);text-align:right}
+@media(max-width:860px){.where{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-donde" hidden>
+ <div class="wrap where">
+  <div>
+   <h2 class="big" data-es="Dónde estamos" data-en="Where to find us">Dónde estamos</h2>
+   <p class="addr">1600 Lincoln Blvd<br>Venice, CA 90291</p>
+   <p class="soft" data-es="En Lincoln y Palms. Puedes estacionar en la calle de al lado." data-en="At Lincoln &amp; Palms. Park on the side street.">En Lincoln y Palms. Puedes estacionar en la calle de al lado.</p>
+   <div class="cta">
+    <a class="btn tap" href="https://www.google.com/maps/dir/?api=1&destination=Lupita%27s+Tacos+1600+Lincoln+Blvd+Venice+CA+90291"><svg><use href="#i-pin"/></svg><span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span></a>
+    <a class="btn line tap" href="https://www.instagram.com/lupitas_tacos2020/"><svg><use href="#i-ig"/></svg>Instagram</a>
+   </div>
+  </div>
+  <div>
+   <h3 style="font-size:30px;margin-bottom:14px" data-es="Cuándo" data-en="When">Cuándo</h3>
+   <div class="sched" id="sched"></div>
+   <p class="soft" style="margin-top:14px;font-size:15px" data-es="El horario puede cambiar por vacaciones o eventos. Lo avisamos siempre en Instagram." data-en="Hours can change for holidays or events. We always post it on Instagram.">El horario puede cambiar por vacaciones o eventos. Lo avisamos siempre en Instagram.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:#0a0d16;color:#a7a196;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 30px}
+footer b{font:400 22px Shrikhand,Georgia,serif;color:var(--glow)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;padding:0 10px}
+@media(max-width:760px){.bar{display:flex}body{padding-bottom:78px}}
+</style>
+<footer class="band"><div class="wrap"><div><b>Lupita's Tacos</b><br>1600 Lincoln Blvd, Venice, CA 90291</div><div><a href="https://www.instagram.com/lupitas_tacos2020/">@lupitas_tacos2020</a></div></div></footer>
+<div class="bar">
+ <a class="btn tap" href="https://www.google.com/maps/dir/?api=1&destination=Lupita%27s+Tacos+1600+Lincoln+Blvd+Venice+CA+90291"><svg><use href="#i-pin"/></svg><span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span></a>
+ <a class="btn line tap" href="https://ig.me/m/lupitas_tacos2020"><svg><use href="#i-msg"/></svg><span data-es="Escribir" data-en="Message">Escribir</span></a>
+</div>
+
+<script>
+{
+let L='es';const T=(a,b)=>L==='es'?a:b;const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Horario: el que publicaron en Instagram (viernes 6–11 PM). Domingo: pollos asados en Venice & Centinela, hora a confirmar */
+const OPEN={5:[18,23]};
+const FILLS=[
+ {k:'pescado',es:'Pescado',en:'Fish',c:'#f5a524',s:'Baja',tip:['El de pescado empanizado es el clásico. En taco o en burrito.','The battered fish is the classic. Get it as a taco or a burrito.']},
+ {k:'camaron',es:'Camarón',en:'Shrimp',c:'#ff8a6a',tip:['Camarón en quesadilla, con la tortilla recién hecha.','Shrimp quesadilla on a fresh tortilla.']},
+ {k:'calamar',es:'Calamar',en:'Calamari',c:'#e8dcc6',tip:['Calamar en taco: el que casi nadie más tiene en la calle.','Calamari taco: the one hardly anyone else has on the street.']},
+ {k:'asada',es:'Asada',en:'Steak',c:'#8c3b16',tip:['Asada en plato, con todo, si vienes con hambre.','Steak plate, with everything, if you’re hungry.']},
+ {k:'pollo',es:'Pollo',en:'Chicken',c:'#e0a35a',tip:['Pollo en burrito: buen tamaño y con extras al lado.','Chicken burrito: good size, with extras on the side.']},
+ {k:'veggie',es:'Vegetariano',en:'Veggie',c:'#6fd3c7',tip:['Hay opción vegetariana. Pregunta qué hay esa noche.','There’s a vegetarian option. Ask what’s on that night.']}];
+const FORMATS=[['Tacos','Tacos'],['Burritos','Burritos'],['Platos','Plates'],['Quesadillas','Quesadillas']];
+const ICON=c=>`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 32a18 18 0 0 1 36 0Z" fill="#efd7a3"/><path d="M10 31a14 13 0 0 1 28 0" fill="${c}"/><circle cx="18" cy="25" r="2" fill="#4c9a45"/><circle cx="28" cy="24" r="2" fill="#4c9a45"/></svg>`;
+let fill='pescado';
+function fills(){$('#fills').innerHTML=FILLS.map(f=>`<button class="fill tap" data-f="${f.k}" aria-pressed="${f.k===fill}">${ICON(f.c)}${esc(T(f.es,f.en))}</button>`).join('');
+ $('#fills').querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fill=b.dataset.f;fills()});
+ const f=FILLS.find(x=>x.k===fill);$('#say').innerHTML=`<em>${esc(T(f.es,f.en))}.</em> ${esc(T(f.tip[0],f.tip[1]))}`}
+function matrix(){
+ $('#matrix').innerHTML=`<thead><tr><th></th>${FORMATS.map(f=>`<th>${esc(T(f[0],f[1]))}</th>`).join('')}</tr></thead><tbody>${FILLS.map(f=>`<tr><th>${esc(T(f.es,f.en))}</th>${FORMATS.map(()=>f.k==='veggie'?`<td>${T('pregunte','ask')}</td>`:`<td><b aria-label="sí"></b></td>`).join('')}</tr>`).join('')}</tbody>`;
+}
+const la=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));
+const fmt=h=>`${((h+11)%12)+1} ${h<12?'AM':'PM'}`;
+const DAYS=[['domingo','Sunday'],['lunes','Monday'],['martes','Tuesday'],['miércoles','Wednesday'],['jueves','Thursday'],['viernes','Friday'],['sábado','Saturday']];
+function clock(){
+ const n=la(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60+n.getSeconds()/3600;
+ const today=OPEN[d];const isOpen=today&&h>=today[0]&&h<today[1];
+ $('#stand').classList.toggle('lit',!!isOpen);
+ const st=$('#state');st.classList.toggle('on',!!isOpen);
+ if(isOpen){const left=today[1]-h;st.querySelector('b').textContent=T(`Abierto ahora · hasta las ${fmt(today[1])}`,`Open now · until ${fmt(today[1])}`);
+  $('#count').innerHTML=`<div><b>${Math.floor(left)}</b><span>${T('horas','hours')}</span></div><div><b>${Math.floor(left%1*60)}</b><span>${T('min','min')}</span></div>`;return}
+ let k=0,dd=d;for(;k<8;k++){dd=(d+k)%7;const o=OPEN[dd];if(o&&(k>0||h<o[0]))break}
+ const target=new Date(n);target.setDate(n.getDate()+k);target.setHours(OPEN[dd][0],0,0,0);
+ let s=Math.max(0,(target-n)/1000);const D=Math.floor(s/86400);s-=D*86400;const H=Math.floor(s/3600);s-=H*3600;const M=Math.floor(s/60);
+ st.querySelector('b').textContent=T(`Cerrado · abrimos el ${DAYS[dd][0]} a las ${fmt(OPEN[dd][0])}`,`Closed · we open ${DAYS[dd][1]} at ${fmt(OPEN[dd][0])}`);
+ $('#count').innerHTML=[[D,T('días','days')],[H,T('horas','hours')],[M,'min']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+}
+function bulbs(){let s='';for(let i=0;i<16;i++){const x=30+i*32,y=70+Math.sin(i/15*Math.PI)*28+ (i%2?4:0);s+=`<circle class="bulb" cx="${x}" cy="${y+8}" r="6"/>`}$('#bulbs').innerHTML=s}
+function sched(){const d=la().getDay();
+ $('#sched').innerHTML=[[5,T('Viernes','Friday'),T('6 PM – 11 PM · tacos en Lincoln','6 PM – 11 PM · tacos on Lincoln')],[0,T('Domingo','Sunday'),T('Pollos asados en Venice & Centinela','Rotisserie chicken at Venice & Centinela')]].map(x=>`<div class="${x[0]===d?'today':''}"><b>${x[1]}</b><span>${x[2]}</span></div>`).join('')}
+/* Catering */
+const Q={ev:[['Cumpleaños','Birthday'],['Fiesta de escuela','School party'],['Evento de trabajo','Work event'],['Otro','Other']],pp:[['25–50','25–50'],['50–100','50–100'],['100+','100+']],wh:[['Este mes','This month'],['El mes que viene','Next month'],['Más adelante','Later on']]};
+const A={ev:0,pp:0,wh:0};
+function form(){document.querySelectorAll('.opts').forEach(o=>{const q=o.dataset.q;o.innerHTML=Q[q].map((x,i)=>`<button class="opt tap" data-i="${i}" aria-pressed="${A[q]===i}">${esc(T(x[0],x[1]))}</button>`).join('');
+  o.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{A[q]=+b.dataset.i;form()})});
+ $('#prev').textContent=msgText()}
+const msgText=()=>T(`Hola Lupita's, quiero catering para: ${Q.ev[A.ev][0].toLowerCase()}, unas ${Q.pp[A.pp][0]} personas, ${Q.wh[A.wh][0].toLowerCase()}. ¿Me pasan precio y fechas disponibles? Gracias.`,`Hi Lupita’s, I’d like catering for a ${Q.ev[A.ev][1].toLowerCase()}, about ${Q.pp[A.pp][1]} people, ${Q.wh[A.wh][1].toLowerCase()}. Could you send me pricing and open dates? Thanks!`);
+$('#cpy').onclick=async()=>{try{await navigator.clipboard.writeText(msgText());$('#msg').textContent=T('Copiado. Ábrelo en Instagram y pégalo.','Copied. Open Instagram and paste it.')}catch(e){$('#msg').textContent=T('No se pudo copiar. Mantén pulsado el texto para copiarlo.','Couldn’t copy. Press and hold the text to copy it.')}};
+
+let page='inicio';const P=['inicio','carta','domingos','catering','donde'];
+function draw(){fills();matrix();clock();sched();form()}
+function go(p){page=p;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!=='p-'+p);
+ document.querySelectorAll('.only-home').forEach(s=>s.hidden=p!=='inicio');
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===p));
+ if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);draw();scrollTo(0,0)}
+function lang(){document.documentElement.lang=L;
+ document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[L]);
+ document.querySelectorAll('[data-html-es]').forEach(e=>e.innerHTML=L==='es'?e.dataset.htmlEs:e.dataset.htmlEn);
+ $('#lang').textContent=L==='es'?'EN':'ES';$('#msg').textContent='';draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('#lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(P.includes(h)&&h!==page)go(h)});
+bulbs();const h0=location.hash.slice(1);go(P.includes(h0)?h0:'inicio');
+setInterval(clock,30000);
+}
+</script>
+</body>
+</html>
