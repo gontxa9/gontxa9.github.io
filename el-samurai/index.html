@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tacos y Mariscos El Samurai · Watts</title>
+<meta name="claude:search" content="Web de un negocio familiar de tacos y mariscos en Watts, South Los Angeles, con un restaurante y un camión en Central Avenue, en español e inglés. Portada con un reloj de 24 horas que muestra qué local está abierto ahora y botones para llamar y pedir. Incluye la carta por categorías, los dos locales con horario, y catering y taquizas.">
+<meta name="description" content="Tacos, mariscos, ceviches, quesabirria, burritos y chilaquiles en Watts. Restaurante 11212 S Central Ave (7 AM–10 PM) y camión 11524 S Central Ave (10 AM–3 AM). Todos los días.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: de barrio, orgullo de Watts, familia; directo y con hambre, día y noche
+   IDEA: el reloj de 24 horas: siempre hay un Samurai abierto, el restaurante de día y el camión hasta las 3
+   PICTURE: un reloj grande con dos arcos de colores, uno por local, y la aguja en la hora de ahora
+   COLOUR and TYPE: tinta casi negra, rojo chile (solo acción), sol de mañana ámbar y azul mar de noche; Big Shoulders Display + Work Sans
+   LAYOUT: apartados en un archivo, franjas, barra fija Llamar restaurante / Llamar camión */
+:root{color-scheme:light dark;--bg:light-dark(#f7f2ea,#101214);--card:light-dark(#fffbf4,#1a1d21);--ink:light-dark(#17181a,#f2ede4);--soft:light-dark(#655d52,#a9a397);--line:light-dark(#e6dccd,#2d3136);--act:light-dark(#c8202b,#ff5a5f);--onact:light-dark(#fff,#2a0406);--day:#f0a92b;--night:#2f6fb3;--sea:#1f8a8a;--sh:0 1px 2px rgba(20,15,5,.06),0 10px 26px rgba(20,15,5,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:900;line-height:.95;letter-spacing:-.005em;text-wrap:balance;margin:0;text-transform:uppercase}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto}.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--act);color:var(--onact);font:800 16px "Work Sans",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s;white-space:nowrap}
+.btn.line{background:transparent;color:var(--act);box-shadow:inset 0 0 0 2px var(--act)}
+.btn>svg{width:18px;height:18px;flex:none}.btn:active,.tap:active{transform:scale(.95)}
+:focus-visible{outline:3px solid var(--day);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="i-store" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 10v10h16V10M3 10l2-6h14l2 6Z"/><path d="M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 6h12v10H2ZM14 10h4l3 3v3h-7Z"/><circle cx="6" cy="17" r="2" fill="currentColor"/><circle cx="17" cy="17" r="2" fill="currentColor"/></symbol>
+</svg>
+
+<style>
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);max-width:1200px;margin:0 auto}
+.brand{text-decoration:none;line-height:1;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:30px;border-radius:50%;background:var(--act);flex:none}
+.brand b{font:900 26px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase}.brand small{display:block;font:700 12px "Work Sans",system-ui,sans-serif;color:var(--soft);margin-top:3px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;border:0;background:none;font:700 16px "Work Sans",system-ui,sans-serif;color:var(--soft);padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer}
+nav button[aria-current=true]{color:var(--ink);background:var(--card);box-shadow:var(--sh)}
+.hc{display:flex;gap:8px;align-items:center}
+.lang{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:800 14px "Work Sans",system-ui,sans-serif;min-height:42px;min-width:48px;cursor:pointer}
+.igb{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--line);background:var(--card)}.igb svg{width:20px;height:20px}
+@media(max-width:860px){.top{flex-wrap:wrap;row-gap:4px}nav{order:3;width:calc(100% + 2*max(5vw,18px));margin:0 calc(-1*max(5vw,18px));padding:0 max(5vw,18px)}.hc{margin-left:auto}}
+</style>
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio"><i aria-hidden="true"></i><span><b>El Samurai</b><small data-es="Tacos y mariscos · Watts" data-en="Tacos &amp; mariscos · Watts">Tacos y mariscos · Watts</small></span></a>
+  <nav id="nav">
+   <button data-go="inicio" data-es="Inicio" data-en="Home">Inicio</button>
+   <button data-go="carta" data-es="Carta" data-en="Menu">Carta</button>
+   <button data-go="locales" data-es="Los dos locales" data-en="Both locations">Los dos locales</button>
+   <button data-go="catering" data-es="Taquizas" data-en="Catering">Taquizas</button>
+  </nav>
+  <div class="hc">
+   <a class="igb tap" href="https://www.instagram.com/tacosymariscoselsamurai/" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+   <button class="lang tap" id="lang" aria-label="English / Español">EN</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(54px,8.6vw,112px)}
+.hero h1 em{font-style:normal;color:var(--act)}
+.hero .lead{font-size:19px;color:var(--soft);max-width:40ch;margin:18px 0 26px}
+.now{display:grid;gap:10px}
+.loc{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;background:var(--card);border-radius:16px;padding:14px 16px;box-shadow:var(--sh)}
+.loc>svg{width:26px;height:26px}
+.loc b{display:block;font-size:16px}.loc span{font-size:14px;color:var(--soft)}
+.loc .st{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.03em;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--soft);white-space:nowrap}
+.loc .st.on{background:#1f9d55;color:#fff}
+.loc .btn{min-height:42px;padding:0 14px}
+.dialbox{position:relative}
+.dial svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+.hand{transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-origin:250px 250px}
+.times{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.times button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:42px;padding:0 14px;font:700 14px "Work Sans",system-ui,sans-serif;cursor:pointer}
+.times button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.legend{display:flex;justify-content:center;gap:18px;margin-top:12px;font-size:14px;color:var(--soft)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){.loc{grid-template-columns:auto 1fr}.loc .btn{grid-column:1/-1}}
+</style>
+<section class="page band hero" id="p-inicio">
+ <div class="wrap">
+  <div>
+   <h1 data-html-es="Día o noche, <em>hay Samurai</em>" data-html-en="Day or night, <em>Samurai’s open</em>">Día o noche, <em>hay Samurai</em></h1>
+   <p class="lead" data-es="Negocio de familia en Watts. Tacos, mariscos, ceviches, quesabirria, burritos y chilaquiles. El restaurante abre desde las 7 de la mañana y el camión sigue hasta las 3 de la madrugada, todos los días." data-en="A family business in Watts. Tacos, seafood, ceviches, quesabirria, burritos and chilaquiles. The restaurant opens at 7 a.m. and the truck keeps going until 3 a.m., every day.">Negocio de familia en Watts. Tacos, mariscos, ceviches, quesabirria, burritos y chilaquiles. El restaurante abre desde las 7 de la mañana y el camión sigue hasta las 3 de la madrugada, todos los días.</p>
+   <div class="now" id="now"></div>
+  </div>
+  <div class="dialbox">
+   <div class="dial" aria-hidden="true"><svg viewBox="0 0 500 500" id="dial"></svg></div>
+   <div class="times" id="times" role="group" aria-label="Hora"></div>
+   <div class="legend"><span><i style="background:var(--day)"></i><span data-es="Restaurante" data-en="Restaurant">Restaurante</span></span><span><i style="background:var(--night)"></i><span data-es="Camión" data-en="Truck">Camión</span></span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.strip{background:var(--ink);color:var(--bg)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:color-mix(in srgb,var(--bg) 18%,transparent);border-radius:18px;overflow:hidden}
+.strip .wrap div{background:var(--ink);padding:24px 20px}
+.strip b{display:block;font:900 34px/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;color:var(--day)}
+.strip span{font-size:15px;opacity:.8}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band strip only-home">
+ <div class="wrap">
+  <div><b>7 AM</b><span data-es="Chilaquiles en el restaurante" data-en="Chilaquiles at the restaurant">Chilaquiles en el restaurante</span></div>
+  <div><b data-es="Mediodía" data-en="Noon">Mediodía</b><span data-es="Ceviches y tacos de camarón" data-en="Ceviches and shrimp tacos">Ceviches y tacos de camarón</span></div>
+  <div><b data-es="Noche" data-en="Night">Noche</b><span data-es="Quesabirria y asada fries" data-en="Quesabirria and asada fries">Quesabirria y asada fries</span></div>
+  <div><b>3 AM</b><span data-es="Último taco del camión" data-en="Last taco from the truck">Último taco del camión</span></div>
+ </div>
+</section>
+
+<style>
+.page h2.big{font-size:clamp(46px,7vw,84px)}
+.cats{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-top:28px}
+.ct{grid-column:span 4;background:var(--card);border-radius:18px;padding:22px;box-shadow:var(--sh);position:relative;overflow:hidden}
+.ct.wide{grid-column:span 8}.ct.full{grid-column:1/-1}
+.ct h3{font-size:clamp(30px,3.4vw,40px)}
+.ct p{color:var(--soft);margin:8px 0 0;font-size:15.5px}
+.ct ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.ct li{font-size:14px;font-weight:700;background:var(--bg);border-radius:999px;padding:6px 12px}
+.ct .new{position:absolute;top:16px;right:16px;font:800 12px "Work Sans",system-ui,sans-serif;text-transform:uppercase;background:var(--act);color:var(--onact);padding:5px 10px;border-radius:999px}
+.ct.sea{background:var(--sea);color:#f2ede4}.ct.sea p{color:#d6efec}.ct.sea li{background:rgba(255,255,255,.14)}
+.where{display:block;margin-top:12px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;opacity:.7}
+.pn{color:var(--soft);font-size:15px;margin-top:20px}
+@media(max-width:860px){.ct,.ct.wide{grid-column:1/-1}}
+</style>
+<section class="page band" id="p-carta" hidden>
+ <div class="wrap">
+  <h2 class="big" data-es="La carta" data-en="The menu">La carta</h2>
+  <div class="cats" id="cats"></div>
+  <p class="pn" data-es="Precios: llame al local para pedir y le decimos. La carta puede cambiar entre el restaurante y el camión." data-en="Prices: call to order and we’ll tell you. The menu may differ between the restaurant and the truck.">Precios: llame al local para pedir y le decimos. La carta puede cambiar entre el restaurante y el camión.</p>
+ </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.lc{border-radius:22px;padding:clamp(22px,3vw,34px);color:#f2ede4;position:relative;overflow:hidden}
+.lc.r{background:#3a2a10}.lc.t{background:#10233a}
+.lc>svg.ico{width:40px;height:40px;opacity:.9}
+.lc h3{font-size:clamp(34px,4vw,48px);margin-top:10px}
+.lc .addr{font-size:18px;font-weight:700;margin:8px 0}
+.lc .hrs{font:900 44px/1 "Big Shoulders Display",Impact,sans-serif;margin:14px 0 4px}
+.lc .hrs small{display:block;font:600 14px "Work Sans",system-ui,sans-serif;opacity:.75;margin-top:6px}
+.lc .cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.lc .btn.line{color:#f2ede4;box-shadow:inset 0 0 0 2px #f2ede4}
+.lc .tag{display:inline-block;margin-top:14px;font-size:14px;opacity:.85}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-locales" hidden>
+ <div class="wrap">
+  <h2 class="big" data-es="Dos locales, misma familia" data-en="Two spots, one family">Dos locales, misma familia</h2>
+  <p style="color:var(--soft);max-width:52ch;margin:12px 0 0" data-es="Los dos en Central Avenue, a unas cuadras uno del otro. Abiertos todos los días. Llame para pedir y pasar a recoger." data-en="Both on Central Avenue, a few blocks apart. Open every day. Call ahead for pickup.">Los dos en Central Avenue, a unas cuadras uno del otro. Abiertos todos los días. Llame para pedir y pasar a recoger.</p>
+  <div class="two" id="two"></div>
+ </div>
+</section>
+
+<style>
+.cat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.cat .lead{color:var(--soft);font-size:19px;margin:16px 0 24px;max-width:42ch}
+.cat ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.cat li{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:var(--sh);display:flex;gap:12px;align-items:baseline}
+.cat li b{font:900 24px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;min-width:4.5em;color:var(--act)}
+.cat li span{color:var(--soft)}
+@media(max-width:860px){.cat{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-catering" hidden>
+ <div class="wrap cat">
+  <div>
+   <h2 class="big" data-es="Taquizas y catering" data-en="Taquizas &amp; catering">Taquizas y catering</h2>
+   <p class="lead" data-es="Llevamos los tacos a tu fiesta, cumpleaños o evento. Llame al restaurante o escríbanos por Instagram con la fecha y cuántas personas son." data-en="We bring the tacos to your party, birthday or event. Call the restaurant or message us on Instagram with the date and headcount.">Llevamos los tacos a tu fiesta, cumpleaños o evento. Llame al restaurante o escríbanos por Instagram con la fecha y cuántas personas son.</p>
+   <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <a class="btn tap" href="tel:+13235071835"><svg><use href="#i-phone"/></svg>(323) 507-1835</a>
+    <a class="btn line tap" href="https://ig.me/m/tacosymariscoselsamurai"><svg><use href="#i-ig"/></svg><span data-es="Escribir por Instagram" data-en="Message on Instagram">Escribir por Instagram</span></a>
+   </div>
+  </div>
+  <ul>
+   <li><b data-es="Fecha" data-en="Date">Fecha</b><span data-es="Díganos el día y la hora." data-en="Tell us the day and time.">Díganos el día y la hora.</span></li>
+   <li><b data-es="Personas" data-en="Guests">Personas</b><span data-es="Cuántos van a comer, más o menos." data-en="Roughly how many will eat.">Cuántos van a comer, más o menos.</span></li>
+   <li><b data-es="Lugar" data-en="Place">Lugar</b><span data-es="La dirección de la fiesta." data-en="The party address.">La dirección de la fiesta.</span></li>
+   <li><b data-es="Temporada" data-en="Holidays">Temporada</b><span data-es="En fiestas tomamos pedidos de tamales: pregunte." data-en="We take tamale pre-orders for the holidays: just ask.">En fiestas tomamos pedidos de tamales: pregunte.</span></li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:#0b0c0e;color:#a9a397;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 30px}
+footer b{font:900 26px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;color:#f2ede4}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;padding:0 8px;font-size:15px}
+@media(max-width:760px){.bar{display:flex}body{padding-bottom:78px}}
+</style>
+<footer class="band"><div class="wrap">
+ <div><b>Tacos y Mariscos El Samurai</b><br><span data-es="Con orgullo en South Central Watts" data-en="Proudly serving South Central Watts">Con orgullo en South Central Watts</span></div>
+ <div><span data-es="Restaurante" data-en="Restaurant">Restaurante</span> · 11212 S Central Ave · (323) 507-1835<br><span data-es="Camión" data-en="Truck">Camión</span> · 11524 S Central Ave · (213) 708-5537<br><a href="https://www.instagram.com/tacosymariscoselsamurai/">@tacosymariscoselsamurai</a></div>
+</div></footer>
+<div class="bar">
+ <a class="btn tap" href="tel:+13235071835"><svg><use href="#i-store"/></svg><span data-es="Restaurante" data-en="Restaurant">Restaurante</span></a>
+ <a class="btn tap" href="tel:+12137085537"><svg><use href="#i-truck"/></svg><span data-es="Camión" data-en="Truck">Camión</span></a>
+</div>
+
+<script>
+{
+let L='es';const T=(a,b)=>L==='es'?a:b;const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Horarios publicados en su Instagram (30 nov 2026). El camión cierra a las 3 AM del día siguiente. */
+const LOCS=[
+ {k:'r',es:'Restaurante',en:'Restaurant',addr:'11212 S Central Ave, Los Angeles, CA',tel:'+13235071835',telS:'(323) 507-1835',o:7,c:22,col:'var(--day)',ico:'i-store',maps:'https://www.google.com/maps/dir/?api=1&destination=11212+S+Central+Ave+Los+Angeles+CA'},
+ {k:'t',es:'Camión',en:'Food truck',addr:'11524 S Central Ave, Los Angeles, CA',tel:'+12137085537',telS:'(213) 708-5537',o:10,c:27,col:'var(--night)',ico:'i-truck',maps:'https://www.google.com/maps/dir/?api=1&destination=11524+S+Central+Ave+Los+Angeles+CA'}];
+const fmt=h=>{h=((h%24)+24)%24;const H=Math.floor(h),m=Math.round((h-H)*60);return `${((H+11)%12)+1}${m?':'+String(m).padStart(2,'0'):''} ${H<12?'AM':'PM'}`};
+const isOpen=(l,h)=>(h>=l.o&&h<l.c)||(h+24>=l.o&&h+24<l.c);
+const laNow=()=>{const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));return n.getHours()+n.getMinutes()/60};
+let sel='now';
+const PRESETS=[['now','Ahora','Now'],[8,'8 AM','8 AM'],[13,'1 PM','1 PM'],[23,'11 PM','11 PM'],[2,'2 AM','2 AM']];
+const hourSel=()=>sel==='now'?laNow():sel;
+
+/* Reloj de 24 h: 0 h arriba, sentido horario */
+const P=(h,r)=>{const a=(h/24)*Math.PI*2-Math.PI/2;return[250+Math.cos(a)*r,250+Math.sin(a)*r]};
+function arc(o,c,r){const [x1,y1]=P(o,r),[x2,y2]=P(c,r);const large=(c-o)>12?1:0;return `M${x1} ${y1} A${r} ${r} 0 ${large} 1 ${x2} ${y2}`}
+function dial(){
+ const h=hourSel();let s=`<circle cx="250" cy="250" r="236" fill="var(--card)"/><circle cx="250" cy="250" r="236" fill="none" stroke="var(--line)" stroke-width="2"/>`;
+ s+=`<path d="${arc(6,18,236)}" fill="none" stroke="var(--day)" stroke-width="0" />`;
+ s+=`<path d="${arc(LOCS[0].o,LOCS[0].c,196)}" fill="none" stroke="var(--day)" stroke-width="34" stroke-linecap="round"/>`;
+ s+=`<path d="${arc(LOCS[1].o,LOCS[1].c,148)}" fill="none" stroke="var(--night)" stroke-width="34" stroke-linecap="round"/>`;
+ for(let i=0;i<24;i++){const [x1,y1]=P(i,226),[x2,y2]=P(i,i%6?218:210);s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--soft)" stroke-width="${i%6?1.5:3}"/>`}
+ [[0,'12 AM'],[6,'6 AM'],[12,'12 PM'],[18,'6 PM']].forEach(([i,t])=>{const [x,y]=P(i,108);s+=`<text x="${x}" y="${y+5}" text-anchor="middle" font-family="Work Sans,system-ui,sans-serif" font-weight="800" font-size="14" fill="var(--soft)">${t}</text>`});
+ const ang=h/24*360;
+ s+=`<g class="hand" style="transform:rotate(${ang}deg)"><line x1="250" y1="250" x2="250" y2="34" stroke="var(--act)" stroke-width="6" stroke-linecap="round"/><circle cx="250" cy="34" r="10" fill="var(--act)"/></g>`;
+ const open=LOCS.filter(l=>isOpen(l,h));
+ s+=`<circle cx="250" cy="250" r="76" fill="var(--ink)"/><text x="250" y="244" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="36" fill="var(--bg)">${fmt(h)}</text><text x="250" y="272" text-anchor="middle" font-family="Work Sans,system-ui,sans-serif" font-weight="800" font-size="14" fill="${open.length?'#5fd38d':'#c9c3b8'}">${esc(open.length?T(open.length===2?'Los dos abiertos':open[0].es+' abierto',open.length===2?'Both open':open[0].en+' open'):T('Cerrado','Closed'))}</text>`;
+ $('#dial').innerHTML=s;
+}
+function times(){$('#times').innerHTML=PRESETS.map(p=>`<button class="tap" data-t="${p[0]}" aria-pressed="${String(sel)===String(p[0])}">${esc(T(p[1],p[2]))}</button>`).join('');
+ $('#times').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{sel=b.dataset.t==='now'?'now':+b.dataset.t;times();dial();now()})}
+function now(){const h=hourSel();
+ $('#now').innerHTML=LOCS.map(l=>{const on=isOpen(l,h);return `<div class="loc"><svg><use href="#${l.ico}"/></svg><div><b>${esc(T(l.es,l.en))} <span class="st ${on?'on':''}">${on?T('Abierto','Open'):T('Cerrado','Closed')}</span></b><span>${fmt(l.o)} – ${fmt(l.c)} · ${esc(l.addr.split(',')[0])}</span></div><a class="btn tap" href="tel:${l.tel}"><svg><use href="#i-phone"/></svg>${T('Llamar','Call')}</a></div>`}).join('')}
+
+/* Carta: categorías que publican en Instagram */
+const CATS=[
+ {w:1,es:'Tacos',en:'Tacos',d:['Los de siempre, en tortilla de maíz.','The classics, on corn tortillas.'],i:[['Camarón','Shrimp']],note:1},
+ {es:'Quesabirria',en:'Quesabirria',d:['Tacos de birria con queso y su consomé.','Birria tacos with cheese and consomé.'],i:[]},
+ {w:1,sea:1,es:'Mariscos',en:'Seafood',d:['Ceviches, tacos de camarón y más del mar.','Ceviches, shrimp tacos and more from the sea.'],i:[['Ceviches','Ceviches'],['Tacos de camarón','Shrimp tacos']]},
+ {es:'Burritos',en:'Burritos',d:['Grandes y bien rellenos.','Big and loaded.'],i:[['Chile relleno','Chile relleno']],nw:1},
+ {es:'Quesadillas',en:'Quesadillas',d:['Con la carne que elijas.','With your choice of meat.'],i:[]},
+ {es:'Asada fries',en:'Asada fries',d:['Papas con carne asada y todo encima.','Fries loaded with asada and toppings.'],i:[]},
+ {es:'Chilaquiles',en:'Chilaquiles',d:['Para el desayuno, desde las 7 de la mañana en el restaurante.','For breakfast, from 7 a.m. at the restaurant.'],i:[]},
+ {full:1,es:'Tamales',en:'Tamales',d:['En temporada de fiestas tomamos pedidos por teléfono en el restaurante.','During the holidays we take pre-orders by phone at the restaurant.'],i:[]}];
+function cats(){$('#cats').innerHTML=CATS.map(c=>`<article class="ct ${c.w?'wide':''} ${c.full?'full':''} ${c.sea?'sea':''}">${c.nw?`<span class="new">${T('Nuevo','New')}</span>`:''}<h3>${esc(T(c.es,c.en))}</h3><p>${esc(T(c.d[0],c.d[1]))}</p>${c.i.length?`<ul>${c.i.map(x=>`<li>${esc(T(x[0],x[1]))}</li>`).join('')}</ul>`:''}${c.note?`<span class="where">${T('Pregunte por las carnes del día','Ask for today’s meats')}</span>`:''}</article>`).join('')}
+function two(){const h=laNow();$('#two').innerHTML=LOCS.map(l=>{const on=isOpen(l,h);return `<article class="lc ${l.k}"><svg class="ico"><use href="#${l.ico}"/></svg><h3>${esc(T(l.es,l.en))}</h3><p class="addr">${esc(l.addr)}</p><div class="hrs">${fmt(l.o)} – ${fmt(l.c)}<small>${T('Todos los días','Every day')} · ${on?T('Abierto ahora','Open now'):T('Cerrado ahora','Closed now')}</small></div>
+ <div class="cta"><a class="btn tap" href="tel:${l.tel}"><svg><use href="#i-phone"/></svg>${l.telS}</a><a class="btn line tap" href="${l.maps}"><svg><use href="#i-pin"/></svg>${T('Cómo llegar','Directions')}</a></div></article>`}).join('')}
+
+
+let page='inicio';const PG=['inicio','carta','locales','catering'];
+function draw(){times();dial();now();cats();two()}
+function go(p){page=p;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!=='p-'+p);
+ document.querySelectorAll('.only-home').forEach(s=>s.hidden=p!=='inicio');
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===p));
+ if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);draw();scrollTo(0,0)}
+function lang(){document.documentElement.lang=L;
+ document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[L]);
+ document.querySelectorAll('[data-html-es]').forEach(e=>e.innerHTML=L==='es'?e.dataset.htmlEs:e.dataset.htmlEn);
+ $('#lang').textContent=L==='es'?'EN':'ES';draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('#lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(PG.includes(h)&&h!==page)go(h)});
+const h0=location.hash.slice(1);go(PG.includes(h0)?h0:'inicio');
+setInterval(()=>{if(sel==='now'){dial();now()}},60000);
+}
+</script>
+</body>
+</html>
