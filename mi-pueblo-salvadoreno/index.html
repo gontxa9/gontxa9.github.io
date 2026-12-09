@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Pueblo Salvadoreño</title>
+<meta name="claude:search" content="Web de restaurante salvadoreño en East Los Angeles, en español e inglés. Portada ilustrada con un comal de pupusas que se voltean al tocarlas, carta por categorías con buscador, opiniones y cómo llegar. Barra fija para llamar y pedir indicaciones en el móvil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, de barrio, orgulloso; abuela que te sirve el plato
+   IDEA: el comal de la pupusería y el rótulo pintado a mano del pueblo
+   PICTURE: calle de pueblo con casitas de colores y un comal humeante delante
+   COLOUR and TYPE: azul bandera (solo acción), amarillo maíz en franjas, rojo chile mínimo; Lilita One + Nunito Sans
+   LAYOUT: apartados en un solo archivo, barra de ruta solo en subapartados, barra fija Llamar / Cómo llegar en móvil */
+:root{color-scheme:light dark;--bg:light-dark(#f5efe3,#17140f);--bg2:light-dark(#fbf7ef,#201c16);--ink:light-dark(#231d16,#f1ebe0);--soft:light-dark(#6b5f50,#b9ad9c);--act:light-dark(#0f47af,#6f9dff);--actink:light-dark(#fff,#0b1530);--maiz:#f2b630;--chile:#c8372a;--deep:#12233f;--line:light-dark(#e3d9c7,#3a3329);--sh:0 1px 2px rgba(40,25,5,.06),0 6px 18px rgba(40,25,5,.06)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+h1,h2,h3{font-family:"Lilita One",system-ui,sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--act);color:var(--actink);font-weight:800;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:800;transition:transform .3s}
+.btn:active,.tap:active{transform:scale(.95)}.btn.ghost{background:transparent;color:var(--act);box-shadow:inset 0 0 0 2px var(--act)}
+.btn svg{width:18px;height:18px;flex:none}
+:focus-visible{outline:3px solid var(--maiz);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{font-family:"Lilita One";font-size:24px;color:var(--ink);text-decoration:none;line-height:1}.logo small{display:block;font:800 12px "Nunito Sans";color:var(--soft)}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;border:0;background:none;font:700 16px "Nunito Sans";color:var(--soft);padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}
+nav button[aria-current=true]{color:var(--ink);background:var(--bg2);box-shadow:var(--sh)}
+.lang{flex:none;border:2px solid var(--line);background:var(--bg2);border-radius:999px;font:800 14px "Nunito Sans";color:var(--ink);min-height:40px;padding:0 12px;cursor:pointer}
+.crumb{display:none;align-items:center;gap:8px;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto;font-size:15px;color:var(--soft)}
+.crumb.on{display:flex}.crumb button{background:none;border:0;color:var(--act);font:inherit;font-weight:700;cursor:pointer;padding:6px 2px}
+.crumb svg{width:16px;height:16px}
+@media(max-width:760px){.top{flex-wrap:wrap}nav{order:3;width:100%;margin:0}.lang{margin-left:auto}}
+</style>
+<header>
+  <div class="top">
+    <a class="logo" href="#inicio">Mi Pueblo<small data-es="Restaurante y Pupusería · East L.A." data-en="Restaurant & Pupusería · East L.A.">Restaurante y Pupusería · East L.A.</small></a>
+    <nav id="nav">
+      <button data-go="inicio" data-es="Inicio" data-en="Home">Inicio</button>
+      <button data-go="carta" data-es="Carta" data-en="Menu">Carta</button>
+      <button data-go="opiniones" data-es="Opiniones" data-en="Reviews">Opiniones</button>
+      <button data-go="visita" data-es="Visítanos" data-en="Visit us">Visítanos</button>
+    </nav>
+    <button class="lang tap" id="lang" aria-label="Cambiar idioma / Change language">EN</button>
+  </div>
+  <div class="crumb" id="crumb"></div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}.hero h1 span{display:block;font-size:.55em;color:var(--soft);margin-top:10px;font-family:"Nunito Sans";font-weight:800;letter-spacing:0}
+.hero p{color:var(--soft);max-width:34ch;margin:18px 0 24px}
+.rate{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-weight:800}.rate svg{width:20px;height:20px;fill:var(--maiz)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.scene{position:relative;border-radius:24px;overflow:hidden;background:var(--deep);aspect-ratio:5/4}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.pup{cursor:pointer}.pup .face{transition:transform .5s;transform-box:fill-box;transform-origin:center}
+.pup.flip .face{transform:scaleY(-1)}
+.steam{animation:rise 3.2s ease-in-out infinite;opacity:.0}
+@keyframes rise{0%{transform:translateY(8px);opacity:0}40%{opacity:.55}100%{transform:translateY(-26px);opacity:0}}
+.fact{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(18,35,63,.86);color:#fff;border-radius:14px;padding:12px 16px;font-size:15px;backdrop-filter:blur(4px)}
+.fact b{color:var(--maiz)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.scene{order:-1}}
+</style>
+<main>
+<section class="page band" id="p-inicio">
+ <div class="wrap hero">
+  <div>
+   <div class="rate"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4L1.5 9.6 9 8.9z"/></svg><span data-es="4,7 en Google · más de 400 reseñas" data-en="4.7 on Google · 400+ reviews">4,7 en Google · más de 400 reseñas</span></div>
+   <h1 data-es="Sabor de pueblo en East L.A." data-en="A taste of home in East L.A.">Sabor de pueblo en East L.A.</h1>
+   <p data-es="Pupusas hechas a mano, sopa de pata, mariscada de coco y carnes guisadas o asadas, como en El Salvador. Abierto todos los días." data-en="Handmade pupusas, sopa de pata, coconut seafood soup and stewed or grilled meats, just like back in El Salvador. Open every day.">Pupusas hechas a mano, sopa de pata, mariscada de coco y carnes guisadas o asadas, como en El Salvador. Abierto todos los días.</p>
+   <div class="cta">
+    <a class="btn tap" href="tel:+12134662603"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span data-es="Llamar y pedir" data-en="Call to order">Llamar y pedir</span></a>
+    <button class="btn ghost tap" data-go="carta" data-es="Ver la carta" data-en="See the menu">Ver la carta</button>
+   </div>
+  </div>
+  <div class="scene" id="scene">
+   <svg viewBox="0 0 500 400" aria-label="Calle de pueblo con un comal de pupusas">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3a6b"/><stop offset=".7" stop-color="#e98a4a"/><stop offset="1" stop-color="#f6c26b"/></linearGradient>
+     <radialGradient id="pupG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f7dc9a"/><stop offset=".7" stop-color="#e2b25d"/><stop offset="1" stop-color="#b9813a"/></radialGradient>
+     <g id="house"><rect width="80" height="90" rx="2"/><path d="M-6 2 40-26 86 2z" fill="#8c3b25"/><rect x="28" y="48" width="24" height="42" fill="#3a2414" opacity=".85"/><rect x="10" y="18" width="16" height="18" fill="#fff6dd" opacity=".9"/><rect x="54" y="18" width="16" height="18" fill="#fff6dd" opacity=".9"/></g>
+    </defs>
+    <rect width="500" height="400" fill="url(#sky)"/>
+    <circle cx="390" cy="120" r="34" fill="#ffe3a3" opacity=".9"/>
+    <path d="M0 190 Q90 140 180 180 T360 170 T500 160 V260 H0z" fill="#2b4a3a" opacity=".55"/>
+    <g transform="translate(18 170)"><use href="#house" fill="#2f7fd1"/></g>
+    <g transform="translate(112 160)"><use href="#house" fill="#f2b630"/></g>
+    <g transform="translate(206 172)"><use href="#house" fill="#e46a8c"/></g>
+    <g transform="translate(300 162)"><use href="#house" fill="#3fae8a"/></g>
+    <g transform="translate(394 170)"><use href="#house" fill="#f0f0e6"/></g>
+    <rect x="160" y="132" width="180" height="26" rx="4" fill="#f5efe3"/><text x="250" y="151" text-anchor="middle" font-family="Lilita One" font-size="17" fill="#0f47af">PUPUSERÍA MI PUEBLO</text>
+    <rect y="258" width="500" height="142" fill="#3b2a1f"/>
+    <ellipse cx="250" cy="352" rx="210" ry="34" fill="#000" opacity=".35"/>
+    <ellipse cx="250" cy="330" rx="205" ry="52" fill="#262626"/>
+    <ellipse cx="250" cy="324" rx="195" ry="46" fill="#3a3a3a"/>
+    <ellipse cx="250" cy="318" rx="180" ry="38" fill="#2d2d2d"/>
+    <g id="pups"></g>
+   </svg>
+   <div class="fact" id="fact"><b data-es="Toca una pupusa" data-en="Tap a pupusa">Toca una pupusa</b> <span data-es="y dale la vuelta en el comal." data-en="to flip it on the comal.">y dale la vuelta en el comal.</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.strip{background:var(--maiz);color:#2a1d05}.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.strip h3{font-size:24px;margin-bottom:6px}.strip p{margin:0;font-size:16px}
+@media(max-width:760px){.strip .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band strip page-home">
+ <div class="wrap">
+  <div><h3 data-es="Hechas al momento" data-en="Made to order">Hechas al momento</h3><p data-es="Las pupusas salen del comal con su curtido y su salsa." data-en="Pupusas come straight off the comal with curtido and salsa.">Las pupusas salen del comal con su curtido y su salsa.</p></div>
+  <div><h3 data-es="Mesas para la familia" data-en="Room for the whole family">Mesas para la familia</h3><p data-es="Local amplio con mesas grandes para grupos." data-en="A roomy dining room with big tables for groups.">Local amplio con mesas grandes para grupos.</p></div>
+  <div><h3 data-es="Desayuno típico" data-en="Salvadoran breakfast">Desayuno típico</h3><p data-es="Abrimos a las 8:30 de la mañana, todos los días." data-en="We open at 8:30 a.m., every day.">Abrimos a las 8:30 de la mañana, todos los días.</p></div>
+ </div>
+</section>
+
+<style>
+.search{display:flex;align-items:center;gap:10px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:0 18px;max-width:520px;margin:18px 0 26px}
+.search svg{width:20px;height:20px;color:var(--soft);flex:none}.search input{border:0;background:none;font:16px "Nunito Sans";color:var(--ink);height:50px;width:100%;outline:none}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.cat{background:var(--bg2);border-radius:16px;padding:20px;box-shadow:var(--sh);border:0;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:transform .3s}
+.cat h3{font-size:24px;margin-bottom:6px}.cat p{margin:0;color:var(--soft);font-size:15px}
+.dish{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.dish b{display:block}.dish small{color:var(--soft);font-size:15px}.price{white-space:nowrap;font-weight:800;color:var(--soft);font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:24px;flex-wrap:wrap}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+.page h2{font-size:clamp(32px,4.5vw,48px)}
+</style>
+<section class="page band" id="p-carta" hidden>
+ <div class="wrap">
+  <h2 data-es="La carta" data-en="Our menu">La carta</h2>
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar un plato…" aria-label="Buscar"></label>
+  <div id="menu"></div>
+  <p class="note" data-es="Precios: pregúntenos por teléfono. La carta completa con precios se sube en cuanto nos la pase el restaurante." data-en="Prices: please ask us by phone. The full priced menu goes up as soon as the restaurant sends it.">Precios: pregúntenos por teléfono. La carta completa con precios se sube en cuanto nos la pase el restaurante.</p>
+ </div>
+</section>
+
+<style>
+.dark{background:var(--deep);color:#f1ebe0}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.rev{background:rgba(255,255,255,.07);border-radius:16px;padding:22px}
+.rev p{font-size:20px;line-height:1.35;margin:0 0 12px;font-weight:600}.rev small{color:#b9c3d6}
+@media(max-width:860px){.revs{grid-template-columns:1fr}}
+</style>
+<section class="page band dark" id="p-opiniones" hidden>
+ <div class="wrap">
+  <h2 data-es="Lo que dicen los vecinos" data-en="What the neighborhood says">Lo que dicen los vecinos</h2>
+  <div class="revs">
+   <div class="rev"><p>“The best Salvadoran food in East Los Angeles!!!!”</p><small data-es="Reseña en Google" data-en="Google review">Reseña en Google</small></div>
+   <div class="rev"><p>“Pueblo #1 for breakfast is a must!”</p><small data-es="Reseña en Google" data-en="Google review">Reseña en Google</small></div>
+   <div class="rev"><p>“We found our new go to restaurant.”</p><small data-es="Reseña en Google" data-en="Google review">Reseña en Google</small></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.hours{width:100%;border-collapse:collapse;margin-top:14px}.hours td{padding:10px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{font-weight:800;color:var(--act)}
+.addr{font-size:20px;font-weight:700;margin:14px 0 18px}.sister{margin-top:22px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-visita" hidden>
+ <div class="wrap visit">
+  <div>
+   <h2 data-es="Ven a vernos" data-en="Come see us">Ven a vernos</h2>
+   <p class="addr">1128 S Atlantic Blvd<br>East Los Angeles, CA 90022</p>
+   <div class="cta">
+    <a class="btn tap" href="https://www.google.com/maps/dir/?api=1&destination=1128+S+Atlantic+Blvd+East+Los+Angeles+CA+90022"><span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span></a>
+    <a class="btn ghost tap" href="tel:+12134662603">(213) 466-2603</a>
+   </div>
+   <p class="sister" data-es="También en nuestro primer local: 1341 E Florence Ave, Los Ángeles. Aparcamiento en la calle." data-en="Also at our first location: 1341 E Florence Ave, Los Angeles. Street parking.">También en nuestro primer local: 1341 E Florence Ave, Los Ángeles. Aparcamiento en la calle.</p>
+  </div>
+  <div>
+   <h3 style="font-size:28px" data-es="Horario" data-en="Hours">Horario</h3>
+   <table class="hours" id="hours"></table>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:#0d1a30;color:#c9d2e3;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.bar .btn{flex:1;justify-content:center}
+@media(max-width:760px){.bar{display:flex}}
+@media(min-width:761px){body{padding-bottom:0}}
+</style>
+<footer class="band"><div class="wrap"><span>Mi Pueblo Salvadoreño Restaurant &amp; Pupusería · 1128 S Atlantic Blvd, East L.A.</span><span>(213) 466-2603</span></div></footer>
+<div class="bar"><a class="btn tap" href="tel:+12134662603" data-es="Llamar" data-en="Call">Llamar</a><a class="btn ghost tap" href="https://www.google.com/maps/dir/?api=1&destination=1128+S+Atlantic+Blvd+East+Los+Angeles+CA+90022" data-es="Cómo llegar" data-en="Directions">Cómo llegar</a></div>
+
+<script>
+{
+let L='es';
+const T=(es,en)=>L==='es'?es:en;
+const CATS=[
+ {id:'pupusas',es:'Pupusas',en:'Pupusas',des:'Hechas a mano en el comal, con curtido y salsa.',den:'Handmade on the comal, with curtido and salsa.',items:[
+  ['Pupusas','Pupusas','Pregunte por los rellenos del día.','Ask for today’s fillings.']]},
+ {id:'antojitos',es:'Antojitos salvadoreños',en:'Salvadoran snacks',des:'Para picar y compartir.',den:'To snack and share.',items:[
+  ['Antojitos salvadoreños','Salvadoran antojitos','Pregunte por los de hoy.','Ask what we have today.']]},
+ {id:'sopas',es:'Sopas',en:'Soups',des:'Caldos de casa, como los de la abuela.',den:'Homestyle soups, like grandma’s.',items:[
+  ['Sopa de pata','Sopa de pata','Sopa tradicional salvadoreña.','Traditional Salvadoran soup.'],
+  ['Mariscada de coco','Coconut seafood soup','Mariscos en caldo de coco.','Seafood in coconut broth.']]},
+ {id:'carnes',es:'Carnes',en:'Meats',des:'Guisadas o asadas.',den:'Stewed or grilled.',items:[
+  ['Carnes guisadas','Stewed meats','Pregunte por el guiso del día.','Ask for today’s stew.'],
+  ['Carnes asadas','Grilled meats','A la plancha.','Off the grill.']]},
+ {id:'desayunos',es:'Desayunos',en:'Breakfast',des:'Desde las 8:30 de la mañana.',den:'From 8:30 a.m.',items:[
+  ['Pueblo #1','Pueblo #1','El desayuno de la casa.','Our house breakfast.']]}
+];
+const FACTS=[
+ ['Pupusas a mano','Handmade pupusas','hechas al momento en el comal.','made to order on the comal.'],
+ ['Sopa de pata','Sopa de pata','un clásico de la casa.','a house classic.'],
+ ['Mariscada de coco','Coconut seafood soup','mariscos en caldo de coco.','seafood in coconut broth.']
+];
+const HRS=[['Lunes','Monday'],['Martes','Tuesday'],['Miércoles','Wednesday'],['Jueves','Thursday'],['Viernes','Friday'],['Sábado','Saturday'],['Domingo','Sunday']];
+let page='inicio',cat=null;
+
+const $=s=>document.querySelector(s);
+function pups(){
+ const g=$('#pups');const pos=[[170,312],[250,318],[330,312]];
+ g.innerHTML=pos.map((p,i)=>`<g class="pup tap" data-i="${i}" tabindex="0" role="button" aria-label="Pupusa ${i+1}"><path class="steam" style="animation-delay:${i*.9}s" d="M${p[0]-6} ${p[1]-26} q6 -10 0 -20 q-6 -10 0 -20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><g class="face"><ellipse cx="${p[0]}" cy="${p[1]+4}" rx="38" ry="15" fill="#000" opacity=".35"/><ellipse cx="${p[0]}" cy="${p[1]}" rx="36" ry="14" fill="url(#pupG)"/><circle cx="${p[0]-10}" cy="${p[1]-3}" r="4" fill="#8a5a24" opacity=".6"/><circle cx="${p[0]+12}" cy="${p[1]+2}" r="3" fill="#8a5a24" opacity=".5"/><circle cx="${p[0]+2}" cy="${p[1]-6}" r="2.5" fill="#8a5a24" opacity=".5"/></g></g>`).join('');
+ g.querySelectorAll('.pup').forEach(el=>{const f=()=>{el.classList.toggle('flip');const k=FACTS[+el.dataset.i];$('#fact').innerHTML=`<b>${T(k[0],k[1])}</b> ${T(k[2],k[3])}`};el.addEventListener('click',f);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+}
+function renderMenu(){
+ const q=$('#q').value.trim().toLowerCase();const m=$('#menu');
+ const price=`<span class="price">${T('Pregunte','Ask')}</span>`;
+ if(q){
+  const hits=CATS.flatMap(c=>c.items.filter(it=>it.join(' ').toLowerCase().includes(q)));
+  m.innerHTML=hits.length?hits.map(it=>`<div class="dish"><div><b>${T(it[0],it[1])}</b><small>${T(it[2],it[3])}</small></div>${price}</div>`).join(''):`<p>${T('No encontramos ese plato. Llámenos y le decimos.','No match. Give us a call and we’ll tell you.')}</p>`;return;
+ }
+ if(!cat){
+  m.innerHTML=`<div class="cats">${CATS.map(c=>`<button class="cat tap" data-c="${c.id}"><h3>${T(c.es,c.en)}</h3><p>${T(c.des,c.den)}</p></button>`).join('')}</div>`;
+  m.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;draw()});return;
+ }
+ const i=CATS.findIndex(c=>c.id===cat),c=CATS[i],pv=CATS[i-1],nx=CATS[i+1];
+ m.innerHTML=`<h3 style="font-size:30px;margin-bottom:8px">${T(c.es,c.en)}</h3>`+c.items.map(it=>`<div class="dish"><div><b>${T(it[0],it[1])}</b><small>${T(it[2],it[3])}</small></div>${price}</div>`).join('')+
+ `<div class="pager">${pv?`<button class="btn ghost tap" data-c="${pv.id}">← ${T(pv.es,pv.en)}</button>`:'<span></span>'}${nx?`<button class="btn ghost tap" data-c="${nx.id}">${T(nx.es,nx.en)} →</button>`:''}</div>`;
+ m.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cat=b.dataset.c;draw();scrollTo(0,0)});
+}
+function crumb(){
+ const c=$('#crumb');
+ if(page==='carta'&&cat){const k=CATS.find(x=>x.id===cat);
+  c.innerHTML=`<button id="back" aria-label="${T('Volver','Back')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button data-r="inicio">Mi Pueblo</button>›<button data-r="carta">${T('Carta','Menu')}</button>›<span>${T(k.es,k.en)}</span>`;
+  c.classList.add('on');
+  c.querySelector('#back').onclick=()=>{cat=null;draw()};
+  c.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{cat=null;go(b.dataset.r)});
+ }else c.classList.remove('on');
+}
+function hours(){
+ const d=(new Date().getDay()+6)%7;
+ $('#hours').innerHTML=HRS.map((h,i)=>`<tr class="${i===d?'today':''}"><td>${T(h[0],h[1])}${i===d?T(' · hoy',' · today'):''}</td><td>8:30 AM – 7:00 PM</td></tr>`).join('');
+}
+function draw(){renderMenu();crumb();hours()}
+function go(p){
+ page=p;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!=='p-'+p);
+ document.querySelectorAll('.page-home').forEach(s=>s.hidden=p!=='inicio');
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===p));
+ if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);
+ draw();scrollTo(0,0);
+}
+function lang(){
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[L]);
+ $('#lang').textContent=L==='es'?'EN':'ES';
+ $('#q').placeholder=T('Buscar un plato…','Search a dish…');
+ $('#fact').innerHTML=`<b>${T('Toca una pupusa','Tap a pupusa')}</b> ${T('y dale la vuelta en el comal.','to flip it on the comal.')}`;
+ draw();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){cat=null;go(b.dataset.go)}});
+$('#lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+$('#q').addEventListener('input',renderMenu);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(['inicio','carta','opiniones','visita'].includes(h)&&h!==page){cat=null;go(h)}});
+pups();
+const h0=location.hash.slice(1);go(['inicio','carta','opiniones','visita'].includes(h0)?h0:'inicio');
+}
+</script>
+</body>
+</html>
