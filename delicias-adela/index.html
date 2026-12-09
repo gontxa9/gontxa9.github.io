@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delicias Adela · Comida hondureña en West Adams</title>
+<meta name="claude:search" content="Web de un restaurante hondureño y salvadoreño en West Adams, Los Ángeles, en español e inglés. La portada deja montar una baleada tocando ingredientes y dice qué baleada de la carta es. Incluye la carta completa por categorías con buscador, la tiendita de productos hondureños, horario, cómo llegar y pedido por DoorDash.">
+<meta name="description" content="Baleadas, pupusas, pollo con tajadas y sopas hondureñas en 5239 W Adams Blvd, Los Ángeles. Llama al (323) 939-1458 o pide por DoorDash.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cocina de casa, orgullo catracho, nada de plantilla
+   IDEA: el comal y la tortilla de harina: la baleada se arma en la portada
+   PICTURE: una baleada grande que cambia con lo que tocas
+   COLOUR and TYPE: azul turquesa catracho (solo acción), amarillo tajada, crema de harina; Alfa Slab One (rótulo pintado) + Figtree
+   LAYOUT: apartados en un archivo, carta tipo menú impreso con líneas de puntos, barra fija Llamar / Pedir en móvil */
+:root{color-scheme:light dark;--bg:light-dark(#f7f1e6,#15120e);--card:light-dark(#fffaf1,#1f1a14);--ink:light-dark(#22190f,#f2eadc);--soft:light-dark(#6e604e,#b5a893);--line:light-dark(#e6dac6,#3a3127);--act:light-dark(#0a6f8f,#5cc6e6);--onact:light-dark(#fff,#062a36);--sea:#0b3a4c;--tajada:#f3b53c;--chile:#c43d2b;--sh:0 1px 2px rgba(50,30,5,.06),0 8px 24px rgba(50,30,5,.07);--r:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto}.band{padding:clamp(36px,6vw,88px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--act);color:var(--onact);font:800 16px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .3s,opacity .3s;white-space:nowrap}
+.btn.line{background:transparent;color:var(--act);box-shadow:inset 0 0 0 2px var(--act)}
+.btn svg{width:18px;height:18px;flex:none}.tap:active,.btn:active{transform:scale(.95)}
+:focus-visible{outline:3px solid var(--tajada);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 8h14l-1 12H6L5 8Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7.1L12 17.3 5.8 21l1.6-7.1L2 9.2l7.1-.6z"/></symbol>
+</svg>
+
+<style>
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:18px;padding:10px max(5vw,18px);max-width:1200px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:400 22px/1 "Alfa Slab One",Rockwell,Georgia,serif}.brand small{display:block;font:700 12px Figtree,system-ui,sans-serif;color:var(--soft);margin-top:3px}
+.stars5{display:flex;gap:2px;color:var(--act)}.stars5 svg{width:9px;height:9px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+nav button{flex:none;border:0;background:none;font:700 16px Figtree,system-ui,sans-serif;color:var(--soft);padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer;transition:color .3s,background .3s}
+nav button[aria-current=true]{color:var(--ink);background:var(--card);box-shadow:var(--sh)}
+.hdr-cta{display:flex;gap:8px;align-items:center}
+.lang{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:800 14px Figtree,system-ui,sans-serif;min-height:42px;min-width:48px;cursor:pointer}
+.hdr-cta .btn{min-height:42px;padding:0 16px}
+.crumb{display:none;align-items:center;gap:6px;flex-wrap:wrap;padding:6px max(5vw,18px) 10px;max-width:1200px;margin:0 auto;font-size:15px;color:var(--soft)}
+.crumb.on{display:flex}.crumb button{background:none;border:0;color:var(--act);font:700 15px Figtree,system-ui,sans-serif;cursor:pointer;padding:6px 4px;min-height:36px}
+.crumb .back{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--card);box-shadow:var(--sh);padding:0}.crumb .back svg{width:18px;height:18px}
+@media(max-width:860px){.top{flex-wrap:wrap;row-gap:4px}nav{order:3;width:calc(100% + 2*max(5vw,18px));margin:0 calc(-1*max(5vw,18px));padding:0 max(5vw,18px)}.hdr-cta{margin-left:auto}.hdr-cta .order{display:none}}
+</style>
+<header>
+ <div class="top">
+  <a class="brand" href="#inicio" aria-label="Delicias Adela, inicio">
+   <div><b>Delicias Adela</b><small data-es="Cocina hondureña y salvadoreña" data-en="Honduran &amp; Salvadoran kitchen">Cocina hondureña y salvadoreña</small></div>
+  </a>
+  <nav id="nav" aria-label="Apartados">
+   <button data-go="inicio" data-es="Inicio" data-en="Home">Inicio</button>
+   <button data-go="carta" data-es="Carta" data-en="Menu">Carta</button>
+   <button data-go="tienda" data-es="Tiendita" data-en="Market">Tiendita</button>
+   <button data-go="visita" data-es="Visítanos" data-en="Visit">Visítanos</button>
+  </nav>
+  <div class="hdr-cta">
+   <a class="btn order tap dd" href="https://www.doordash.com/store/delicias-adela-restaurant-los-angeles-50338709/"><svg><use href="#i-bag"/></svg><span data-es="Pedir a domicilio" data-en="Order delivery">Pedir a domicilio</span></a>
+   <button class="lang tap" id="lang" aria-label="English / Español">EN</button>
+  </div>
+ </div>
+ <div class="crumb" id="crumb"></div>
+</header>
+
+<main>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.kick{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--soft);margin-bottom:18px}
+.kick .stars5 svg{width:14px;height:14px}
+.hero h1{font-size:clamp(42px,6.4vw,76px)}
+.hero h1 em{font-style:normal;color:var(--act)}
+.hero p.lead{font-size:19px;color:var(--soft);max-width:36ch;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:15px;color:var(--soft)}
+.meta span{display:flex;align-items:center;gap:6px}.meta svg{width:16px;height:16px}
+.open{color:var(--ink);font-weight:700}.open i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2f9e5b;margin-right:6px}
+.open.closed i{background:var(--chile)}
+
+.builder{position:relative;background:var(--sea);border-radius:28px;padding:clamp(18px,3vw,30px);color:#f3ecdf;overflow:hidden;box-shadow:0 30px 60px -30px rgba(11,58,76,.6)}
+.builder::before{content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;background:radial-gradient(closest-side,rgba(243,181,60,.22),transparent);pointer-events:none}
+.bhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;position:relative}
+.bhead h2{font-size:clamp(22px,2.6vw,28px)}.bhead small{color:#a9c3cc;font-size:14px}
+.plate{position:relative;aspect-ratio:388/168;margin:14px 0 18px}
+.plate svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fill{transition:opacity .35s,transform .35s;transform-box:fill-box;transform-origin:center}
+.fill.off{opacity:0;transform:scale(.6)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.chip{border:1.5px solid rgba(243,236,223,.35);background:transparent;color:#f3ecdf;border-radius:999px;min-height:44px;padding:0 16px;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .3s,border-color .3s,color .3s,transform .3s}
+.chip i{width:12px;height:12px;border-radius:50%;flex:none}
+.chip[aria-pressed=true]{background:#f3ecdf;color:var(--sea);border-color:#f3ecdf}
+.chip.base{opacity:.7;cursor:default}
+.result{position:relative;margin-top:18px;padding-top:16px;border-top:1px dashed rgba(243,236,223,.3);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.result b{display:block;font:400 22px/1.1 "Alfa Slab One",Rockwell,Georgia,serif;color:var(--tajada)}
+.result span{font-size:15px;color:#cfe0e5}
+.result .btn{background:var(--tajada);color:#2a1a02}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.builder{order:-1}}
+</style>
+<section class="page band" id="p-inicio">
+ <div class="wrap hero">
+  <div>
+   <div class="kick"><span class="stars5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span data-es="4,8 en Google · 139 opiniones" data-en="4.8 on Google · 139 reviews">4,8 en Google · 139 opiniones</span></div>
+   <h1 data-html-es="La baleada como en La Ceiba, <em>aquí en West Adams</em>" data-html-en="Baleadas like back in La Ceiba, <em>right here in West Adams</em>">La baleada como en La Ceiba, <em>aquí en West Adams</em></h1>
+   <p class="lead" data-es="Tortillas de harina hechas a mano, pollo con tajadas, sopa de caracol, pupusas y desayuno catracho todo el día. Cocina de familia, porciones de casa." data-en="Handmade flour tortillas, pollo con tajadas, conch soup, pupusas and a Honduran breakfast all day long. Family cooking, home-size portions.">Tortillas de harina hechas a mano, pollo con tajadas, sopa de caracol, pupusas y desayuno catracho todo el día. Cocina de familia, porciones de casa.</p>
+   <div class="cta">
+    <a class="btn tap" href="tel:+13239391458"><svg><use href="#i-phone"/></svg><span data-es="Llamar y pedir" data-en="Call to order">Llamar y pedir</span></a>
+    <a class="btn line tap dd" href="https://www.doordash.com/store/delicias-adela-restaurant-los-angeles-50338709/"><svg><use href="#i-bag"/></svg>DoorDash</a>
+   </div>
+   <div class="meta">
+    <span class="open" id="openNow"><i></i><b></b></span>
+    <span><svg><use href="#i-pin"/></svg>5239 W Adams Blvd</span>
+   </div>
+  </div>
+
+  <div class="builder" aria-labelledby="bt">
+   <div class="bhead"><h2 id="bt" data-es="Arma tu baleada" data-en="Build your baleada">Arma tu baleada</h2><small data-es="toca los ingredientes" data-en="tap the fillings">toca los ingredientes</small></div>
+   <div class="plate">
+    <svg viewBox="6 78 388 168" aria-hidden="true">
+     <defs>
+      <radialGradient id="tort" cx=".45" cy=".35" r=".75"><stop offset="0" stop-color="#fbf0d6"/><stop offset=".75" stop-color="#efd9a8"/><stop offset="1" stop-color="#d9b779"/></radialGradient>
+      <radialGradient id="plateG" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9d2c4"/></radialGradient>
+      <clipPath id="open"><path d="M70 150 A130 62 0 0 1 330 150 Z"/></clipPath>
+     </defs>
+     <ellipse cx="200" cy="168" rx="190" ry="72" fill="#061f29" opacity=".45"/>
+     <ellipse cx="200" cy="158" rx="186" ry="70" fill="url(#plateG)"/>
+     <ellipse cx="200" cy="158" rx="150" ry="52" fill="none" stroke="#c9bfae" stroke-width="1.5" opacity=".7"/>
+     <!-- back half of tortilla (open) -->
+     <path d="M62 152 A138 70 0 0 1 338 152 Z" fill="url(#tort)"/>
+     <g clip-path="url(#open)">
+      <path d="M70 150 Q200 92 330 150Z" fill="#7a2f1c"/>
+      <g class="fill" data-f="crema"><path d="M80 150 Q200 104 320 150Z" fill="#fbf6ea"/></g>
+      
+      <g id="layers"></g>
+     </g>
+     <!-- front fold -->
+     <path d="M58 152 Q200 228 342 152 Q200 184 58 152Z" fill="url(#tort)"/>
+     <path d="M58 152 Q200 184 342 152" fill="none" stroke="#c89a55" stroke-width="2" opacity=".6"/>
+     <g fill="#a7763b" opacity=".55"><circle cx="120" cy="180" r="4"/><circle cx="168" cy="192" r="3"/><circle cx="235" cy="190" r="5"/><circle cx="285" cy="176" r="3"/><circle cx="205" cy="200" r="2.5"/><circle cx="105" cy="128" r="3"/><circle cx="300" cy="130" r="4"/></g>
+    </svg>
+   </div>
+   <div class="chips" id="chips"></div>
+   <div class="result" aria-live="polite"><div><b id="rName">Baleada Sencilla</b><span id="rDesc"></span></div><button class="btn tap" id="rGo" data-es="Verla en la carta" data-en="See it on the menu">Verla en la carta</button></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.sig{background:var(--card)}
+.sig h2{font-size:clamp(30px,4vw,46px);max-width:18ch}
+.sig .intro{color:var(--soft);max-width:52ch;margin:14px 0 0}
+.plates{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;margin-top:36px}
+.pl{grid-column:span 4;border-top:3px solid var(--ink);padding-top:16px}
+.pl:nth-child(1){grid-column:span 6}.pl:nth-child(2){grid-column:span 6}
+.pl h3{font-size:clamp(22px,2.4vw,30px)}.pl p{margin:8px 0 0;color:var(--soft);font-size:16px}
+.pl .n{font:800 13px Figtree,system-ui,sans-serif;color:var(--act);margin-bottom:8px;display:block}
+@media(max-width:760px){.pl,.pl:nth-child(1),.pl:nth-child(2){grid-column:1/-1}}
+</style>
+<section class="band sig only-home">
+ <div class="wrap">
+  <h2 data-es="Lo que pide la gente de la casa" data-en="What the regulars order">Lo que pide la gente de la casa</h2>
+  <p class="intro" data-es="Los platos que más salen de la cocina. Todos con su ensalada de repollo y la salsa de la casa." data-en="The dishes that leave the kitchen the most, served with cabbage salad and house salsa.">Los platos que más salen de la cocina. Todos con su ensalada de repollo y la salsa de la casa.</p>
+  <div class="plates" id="plates"></div>
+ </div>
+</section>
+
+<style>
+.quote{background:var(--sea);color:#f3ecdf}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end}
+.quote blockquote{margin:0;font:400 clamp(28px,4vw,48px)/1.1 "Alfa Slab One",Rockwell,Georgia,serif}
+.quote cite{display:block;margin-top:16px;font:700 15px Figtree,system-ui,sans-serif;font-style:normal;color:#a9c3cc}
+.quote .side p{margin:0 0 18px;color:#cfe0e5}
+.quote .btn{background:var(--tajada);color:#2a1a02}
+@media(max-width:760px){.quote .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band quote only-home">
+ <div class="wrap">
+  <div><blockquote>“Reminded me of my mom’s cooking.”</blockquote><cite data-es="Opinión en Google" data-en="Google review">Opinión en Google</cite></div>
+  <div class="side"><p data-es="Desayuno, almuerzo y cena, todos los días. Para llevar, para comer aquí o a domicilio." data-en="Breakfast, lunch and dinner, every day. Dine in, take out or delivery.">Desayuno, almuerzo y cena, todos los días. Para llevar, para comer aquí o a domicilio.</p><button class="btn tap" data-go="visita" data-es="Horario y cómo llegar" data-en="Hours &amp; directions">Horario y cómo llegar</button></div>
+ </div>
+</section>
+
+<style>
+.page h2.big{font-size:clamp(34px,5vw,56px)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0 30px}
+.search{flex:1 1 300px;max-width:480px;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:0 18px}
+.search svg{width:20px;height:20px;color:var(--soft);flex:none}.search input{border:0;background:none;font:16px Figtree,system-ui,sans-serif;color:var(--ink);height:50px;width:100%;outline:none}
+.pnote{font-size:14px;color:var(--soft)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.cat{display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:132px;text-align:left;background:var(--card);border:0;border-radius:var(--r);padding:20px;box-shadow:var(--sh);cursor:pointer;color:var(--ink);font:inherit;transition:transform .3s}
+.cat h3{font-size:22px}.cat span{font-size:14px;color:var(--soft)}
+.cat:hover{transform:translateY(-2px)}
+.sheet{background:var(--card);border-radius:20px;box-shadow:var(--sh);padding:clamp(20px,4vw,44px);max-width:860px}
+.sheet h3{font-size:clamp(28px,4vw,40px)}.sheet .sub{color:var(--soft);margin:8px 0 10px}
+.dish{padding:16px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border:0}
+.dish .row{display:flex;align-items:baseline;gap:10px;font-weight:800;font-size:18px}
+.dish .row::after{content:"";flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);order:1}
+.dish .row em{order:2;font-style:normal;font-weight:700;font-size:14px;color:var(--soft);white-space:nowrap}
+.dish p{margin:4px 0 0;color:var(--soft);font-size:15.5px;max-width:62ch}
+.hl{background:color-mix(in srgb,var(--tajada) 45%,transparent);border-radius:3px}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px}
+.empty{padding:30px 0;color:var(--soft)}
+</style>
+<section class="page band" id="p-carta" hidden>
+ <div class="wrap">
+  <h2 class="big" data-es="La carta" data-en="The menu">La carta</h2>
+  <div class="tools">
+   <label class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" autocomplete="off" placeholder="Busca: baleada, caracol, tajadas…" aria-label="Buscar en la carta"></label>
+   <span class="pnote" data-es="Precios: pregunte en el local o por teléfono." data-en="Prices: ask in store or by phone.">Precios: pregunte en el local o por teléfono.</span>
+  </div>
+  <div id="menu"></div>
+ </div>
+</section>
+
+<style>
+.shop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,64px);align-items:start}
+.shop .lead{color:var(--soft);max-width:40ch;margin-top:14px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.prod{background:var(--card);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
+.prod b{display:block;font-size:17px}.prod span{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.shop{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-tienda" hidden>
+ <div class="wrap shop">
+  <div>
+   <h2 class="big" data-es="La tiendita catracha" data-en="The Honduran corner store">La tiendita catracha</h2>
+   <p class="lead" data-es="Lo que se extraña de allá: Tortrix, Zambos, semitas, chile olanchano y la bolsa de horchata de morro para hacerla en casa." data-en="The things you miss from back home: Tortrix, Zambos, semitas, chile olanchano and morro-seed horchata mix to make at home.">Lo que se extraña de allá: Tortrix, Zambos, semitas, chile olanchano y la bolsa de horchata de morro para hacerla en casa.</p>
+   <p class="pnote" data-es="Disponibilidad según el día. Pregunte en el mostrador." data-en="Availability varies. Ask at the counter.">Disponibilidad según el día. Pregunte en el mostrador.</p>
+  </div>
+  <div class="shelf" id="shelf"></div>
+ </div>
+</section>
+
+<style>
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.addr{font:400 clamp(24px,3vw,32px)/1.15 "Alfa Slab One",Rockwell,Georgia,serif;margin:18px 0 6px}
+.visit .soft{color:var(--soft);margin:0 0 22px}
+.hours{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{font-weight:800;color:var(--act)}
+.mapcard{margin-top:22px;border-radius:20px;overflow:hidden;background:var(--sea);color:#f3ecdf;position:relative;aspect-ratio:16/9}
+.mapcard svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-visita" hidden>
+ <div class="wrap visit">
+  <div>
+   <h2 class="big" data-es="Ven a comer" data-en="Come eat with us">Ven a comer</h2>
+   <p class="addr">5239 W Adams Blvd<br>Los Angeles, CA 90016</p>
+   <p class="soft" data-es="En West Adams, entre Mid-City y Culver City." data-en="In West Adams, between Mid-City and Culver City.">En West Adams, entre Mid-City y Culver City.</p>
+   <div class="cta">
+    <a class="btn tap" href="https://www.google.com/maps/dir/?api=1&destination=Delicias+Adela+5239+W+Adams+Blvd+Los+Angeles+CA+90016"><svg><use href="#i-pin"/></svg><span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span></a>
+    <a class="btn line tap" href="tel:+13239391458"><svg><use href="#i-phone"/></svg>(323) 939-1458</a>
+    <a class="btn line tap dd" href="https://www.doordash.com/store/delicias-adela-restaurant-los-angeles-50338709/"><svg><use href="#i-bag"/></svg>DoorDash</a>
+   </div>
+   <div class="mapcard" aria-hidden="true">
+    <svg viewBox="0 0 320 180">
+     <rect width="320" height="180" fill="#0b3a4c"/>
+     <g stroke="#13546b" stroke-width="10"><path d="M0 70H320"/><path d="M0 140H320"/><path d="M60 0V180"/><path d="M250 0V180"/></g>
+     <path d="M0 104H320" stroke="#f3b53c" stroke-width="12"/>
+     <text x="12" y="98" font-family="Figtree" font-weight="800" font-size="11" fill="#f3ecdf">W ADAMS BLVD</text>
+     <g transform="translate(168 104)"><circle r="16" fill="#f3ecdf"/><circle r="7" fill="#c43d2b"/></g>
+     <text x="190" y="88" font-family="Alfa Slab One" font-size="13" fill="#f3ecdf">Delicias Adela</text>
+    </svg>
+   </div>
+  </div>
+  <div>
+   <h3 style="font-size:28px;margin-bottom:10px" data-es="Horario" data-en="Hours">Horario</h3>
+   <table class="hours" id="hours"></table>
+   <p class="pnote" style="margin-top:14px" data-es="Desayuno a cualquier hora del día." data-en="Breakfast served all day.">Desayuno a cualquier hora del día.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+footer{background:#081e27;color:#b9cbd1;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px}
+footer b{color:#f3ecdf;font:400 20px "Alfa Slab One",Rockwell,Georgia,serif}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;min-width:0;padding:0 10px}
+@media(max-width:760px){.bar{display:flex}body{padding-bottom:78px}}
+</style>
+<footer class="band"><div class="wrap"><div><b>Delicias Adela</b><br>5239 W Adams Blvd, Los Angeles, CA 90016</div><div>(323) 939-1458<br><a href="https://www.doordash.com/store/delicias-adela-restaurant-los-angeles-50338709/" class="dd">DoorDash</a></div></div></footer>
+<div class="bar">
+ <a class="btn tap" href="tel:+13239391458"><svg><use href="#i-phone"/></svg><span data-es="Llamar" data-en="Call">Llamar</span></a>
+ <a class="btn line tap dd" href="https://www.doordash.com/store/delicias-adela-restaurant-los-angeles-50338709/"><svg><use href="#i-bag"/></svg><span data-es="Pedir" data-en="Order">Pedir</span></a>
+ <a class="btn line tap" href="https://www.google.com/maps/dir/?api=1&destination=Delicias+Adela+5239+W+Adams+Blvd+Los+Angeles+CA+90016" aria-label="Cómo llegar"><svg><use href="#i-pin"/></svg></a>
+</div>
+
+<script>
+{
+let L='es';const T=(a,b)=>L==='es'?a:b;const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* Carta completa (fuente: carta del restaurante en DoorDash). [nombre, descripción ES, descripción EN] */
+const MENU=[
+{id:'baleadas',es:'Baleadas',en:'Baleadas',sub:['Tortilla de harina hecha a mano con frijoles fritos, mantequilla (crema) y queso.','Handmade flour tortilla with refried beans, crema and cheese.'],items:[
+['Baleada Sencilla','Frijoles, crema y queso.','Refried beans, crema and cheese.'],
+['Baleada con Huevo','Sencilla con huevo.','With eggs.'],
+['Baleada con Aguacate','Sencilla con aguacate.','With avocado.'],
+['Baleada con Chorizo','Sencilla con chorizo.','With sausage.'],
+['Baleada con Huevo y Aguacate','Huevo y aguacate.','Eggs and avocado.'],
+['Baleada con Carne Asada','Con carne asada a la plancha.','With grilled steak.'],
+['Baleada con Pollo','Con pollo a la plancha.','With grilled chicken.'],
+['Baleada con Chuleta','Con chuleta de cerdo.','With pork chop.'],
+['Baleada de Huevo y Chorizo','Huevo revuelto con chorizo.','Eggs scrambled with sausage.'],
+['Baleada de Huevo y Jamón','Huevo revuelto con jamón.','Eggs scrambled with ham.'],
+['Baleada Asada con Aguacate','Carne asada y aguacate.','Grilled steak and avocado.'],
+['Baleada Pollo y Aguacate','Pollo a la plancha y aguacate.','Grilled chicken and avocado.'],
+['Baleada de Carne Asada y Huevo','Carne asada y huevo.','Grilled steak and eggs.'],
+['Baleada Huevo, Chorizo y Aguacate','Huevo con chorizo y aguacate.','Eggs with sausage and avocado.'],
+['Baleada con Todo','Huevo, aguacate y la carne que elijas: pollo, chuleta o carne asada.','Eggs, avocado and your choice of chicken, pork chop or steak.']]},
+{id:'tipicos',es:'Platos típicos hondureños',en:'Honduran classics',sub:['Para picar o para compartir.','To snack on or share.'],items:[
+['Dino Sampler','2 mini baleadas, 2 tacos dorados, 2 catrachitas y 2 pastelitos.','2 mini baleadas, 2 tacos dorados, 2 catrachitas and 2 pastelitos.'],
+['Catrachitas (6)','Tortilla frita con frijoles, carne molida, queso, repollo y salsa de la casa.','Fried tortilla with beans, ground beef, cheese, cabbage and house salsa.'],
+['Pastelitos (3)','Masa frita rellena de carne molida, papa y arroz, con repollo y salsa.','Fried dough filled with ground beef, potato and rice, with cabbage and salsa.'],
+['Tacos Dorados Hondureños (3)','Enrollados y crujientes, de pollo, con repollo, queso y salsa.','Crispy rolled chicken tacos with cabbage, cheese and salsa.'],
+['Enchiladas Catrachas (2)','Tortilla crujiente con carne molida, repollo, queso, huevo y salsa.','Crispy tortilla with ground beef, cabbage, cheese, egg and salsa.'],
+['Tamales','De pollo o de cerdo, por unidad.','Chicken or pork, each.'],
+['Tamales de Elote con Crema (2)','Al vapor o fritos, con crema.','Steamed or fried, with crema.'],
+['Tamalitos de Elote con Crema y Frijoles (2)','Dulces, fríos o calientes, fritos o salcochados.','Sweet corn tamales, hot or cold, fried or boiled.'],
+['Yuca con Chicharrón','Yuca al vapor o frita con chicharrón.','Steamed or fried yuca with crispy pork.'],
+['Yuca con Pata de Cerdo','Yuca con pata de cerdo, repollo y salsa.','Yuca with pork leg, cabbage and salsa.'],
+['Plátanos Fritos con Crema y Frijoles (6)','Seis piezas de plátano frito.','Six pieces of fried plantain.']]},
+{id:'fritos',es:'Platos fritos y tajadas',en:'Fried plates & tajadas',sub:['Con tajadas de guineo verde, repollo y salsa de la casa.','With green banana chips, cabbage salad and house salsa.'],items:[
+['Pollo con Tajadas (pierna y muslo)','El clásico de la casa.','The house classic.'],
+['Pollo con Tajadas (pechuga)','Con pechuga frita.','With fried chicken breast.'],
+['Carne Asada con Tajadas','Carne asada al estilo hondureño.','Honduran-style grilled steak.'],
+['Carne Molida con Tajadas','Carne molida con sus tajadas.','Ground beef with tajadas.'],
+['Chuleta con Tajadas','Chuleta de cerdo con tajadas.','Pork chop with tajadas.'],
+['Chuleta con Papas','Chuleta con papas fritas.','Pork chop with fries.'],
+['Pollo Frito con Papas','Cuarto de pollo frito con papas.','Fried chicken quarter with fries.']]},
+{id:'catracho',es:'Comida hondureña',en:'Honduran plates',sub:['Platos fuertes de allá.','Hearty plates from back home.'],items:[
+['Almuerzo Catracho','Carne asada, pollo frito o chuleta, con tajadas o tortillas, frijoles, arroz, repollo y salsa.','Steak, fried chicken or pork chop with tajadas or tortillas, beans, rice, cabbage and salsa.'],
+['Parrillada Dino (para 2)','Carne asada, pollo, chorizo y chuleta a la parrilla, con todos sus acompañantes.','Grilled steak, chicken, chorizo and pork chops with all the sides, for two.'],
+['Bistec Encebollado Hondureño','Bistec con cebolla en salsa de tomate, arroz, frijoles y repollo.','Steak and onions in tomato sauce with rice, beans and cabbage.'],
+['Mojarra Frita Catracha','Tilapia frita con arroz, frijoles, repollo y tajadas o tortillas.','Fried tilapia with rice, beans, cabbage and tajadas or tortillas.'],
+['Tapado de Res','Guiso de res con tajadas verdes o tortillas.','Beef stew with green plantain chips or tortillas.']]},
+{id:'desayunos',es:'Desayunos',en:'Breakfast',sub:['A cualquier hora. Con frijoles o casamiento, plátano, dos tortillas hechas a mano y crema o queso fresco.','All day. With beans or casamiento, plantain, two handmade tortillas and crema or fresh cheese.'],items:[
+['Desayuno Catracho','Tajadas o tortillas, frijoles, crema, queso, huevos y aguacate. Con o sin carne.','Tajadas or tortillas, beans, crema, cheese, eggs and avocado. With or without meat.'],
+['Huevos Revueltos','Con verduras.','With vegetables.'],
+['Huevos con Chorizo','Revueltos con chorizo.','Scrambled with sausage.'],
+['Huevos con Jamón','Revueltos con jamón.','Scrambled with ham.'],
+['Huevos con Espinaca','Revueltos con espinaca.','Scrambled with spinach.'],
+['Huevos con Ejotes','Revueltos con ejotes.','Scrambled with green beans.'],
+['Huevos con Machaca','Revueltos con carne deshebrada.','Scrambled with shredded beef.'],
+['Huevos Rancheros','Estrellados con salsa de tomate.','Sunny side up with tomato sauce.']]},
+{id:'pupusas',es:'Pupusas',en:'Pupusas',sub:['Hechas a mano, con curtido y salsa.','Handmade, with curtido and salsa.'],items:[
+['Revuelta con Todo','Chicharrón, queso, frijoles y loroco.','Pork, cheese, beans and loroco.'],
+['Chicharrón, Queso y Frijoles','',''],['Chicharrón con Queso','',''],['Queso con Frijoles','',''],['Queso con Loroco','',''],['Queso, Loroco y Frijoles','',''],
+['Pollo con Queso','',''],['Camarón con Queso','Con cebolla, chile y tomate.','With onion, peppers and tomato.'],['Calabaza con Queso','',''],['Espinaca con Queso','',''],['Zanahoria con Queso','',''],['Queso con Jalapeño','',''],
+['Solo Queso','',''],['Solo Chicharrón','',''],['Solo Pollo','',''],['Solo Frijoles','','']]},
+{id:'sopas',es:'Sopas',en:'Soups',sub:['Con arroz y tortillas o tajadas.','With rice and tortillas or plantain chips.'],items:[
+['Sopa de Caracol','Con leche de coco.','Conch soup with coconut milk.'],
+['Mariscada con Coco','Camarón, almejas, jaiba y calamar o pescado en leche de coco.','Shrimp, clams, blue crab and squid or fish in coconut milk.'],
+['Mariscada con Agua','La mariscada en caldo.','The seafood soup in a clear broth.'],
+['Sopa de Camarones con Coco','',''],['Sopa de Camarones con Agua','',''],
+['Sopa de Mondongo con Coco','Al estilo hondureño.','Honduran-style tripe soup.'],
+['Sopa de Frijoles con Chicharrón','Al estilo hondureño.','Honduran-style bean soup with pork rinds.'],
+['Sopa de Gallina India','Según la casa, la mejor que va a probar.','Hen soup. The house says it’s the best you’ll ever try.'],
+['Sopa de Res','Con verduras.','Beef soup with vegetables.']]},
+{id:'pollo',es:'Pollo',en:'Chicken',sub:['Con arroz, frijoles, plátano y tortillas.','With rice, beans, plantains and tortillas.'],items:[
+['Pollo en Crema','En salsa de crema con cebolla.','In a traditional cream sauce with onions.'],
+['Pollo Guisado','Pechuga o pierna, en guiso.','Breast or leg, stewed.'],
+['Pechuga a la Plancha','Con vino y limón.','Grilled with wine and lemon.'],
+['Chile Relleno de Pollo','Chile pasilla con pollo y queso en salsa de tomate.','Pasilla pepper with chicken and cheese in tomato sauce.'],
+['Chile Relleno de Queso','',''],
+['Ensalada de Pollo','Con pechuga marinada a la plancha.','With grilled marinated chicken breast.'],
+['Ensalada Verde','Lechuga, zanahoria, tomate, pepino, espinaca, rábano y aguacate.','Lettuce, carrot, tomato, cucumber, spinach, radish and avocado.']]},
+{id:'res',es:'Carnes',en:'Beef',sub:['Con arroz, frijoles negros, dos tortillas hechas a mano y plátano.','With rice, black beans, two handmade tortillas and plantains.'],items:[
+['Carne Asada','Marinada con cebolla y chile morrón.','Marinated with onions and bell pepper.'],
+['Carne Asada con Chorizo Asado','',''],['Bistec Encebollado','En salsa de tomate.','In tomato sauce.'],
+['Carne Guisada','Con papa, tomate, cebolla, ejotes y chile.','With potato, tomato, onion, green beans and pepper.'],
+['Carne Deshebrada','En salsa de tomate.','In tomato sauce.'],
+['Camarones y Carne Asada','',''],
+['La Fajita Suprema','Res, pollo y camarón con chiles, tomate y cebolla.','Beef, chicken and shrimp with peppers, tomato and onion.']]},
+{id:'mariscos',es:'Mariscos y pescado',en:'Seafood',sub:['',''],items:[
+['Camarones al Mojo de Ajo','En mantequilla de ajo.','In garlic butter.'],
+['Camarones Entomatados','En salsa de tomate con orégano y jengibre.','In tomato sauce with oregano and ginger.'],
+['Chile Relleno de Camarones','',''],
+['Arroz con Camarones','Al estilo hondureño, con huevo, cebollín, tomate y cilantro.','Honduran-style, with egg, green onion, tomato and cilantro.'],
+['Mojarra Frita Salvadoreña','Tilapia frita al estilo salvadoreño.','Salvadoran-style fried tilapia.'],
+['Filete de Pescado','Con limón, vino, tomate y calabacín.','With lemon, wine, tomato and zucchini.'],
+['Salmón a la Plancha','','']]},
+{id:'ninos',es:'Hamburguesas y para niños',en:'Burgers & kids',sub:['Con papas fritas.','With fries.'],items:[
+['Hamburguesa','',''],['Cheeseburger','',''],['Doble Hamburguesa','',''],['Doble Cheeseburger con Bacon','',''],['Hamburguesa de Pollo','',''],['Chicken Nuggets (6)','',''],
+['Pan con Pollo','Pollo deshebrado con rábano, pepino, tomate y cilantro.','Shredded chicken with radish, cucumber, tomato and cilantro.']]},
+{id:'bebidas',es:'Jugos, licuados y bebidas',en:'Juices, shakes & drinks',sub:['Aguas en 16, 20 y 24 oz.','Aguas frescas in 16, 20 and 24 oz.'],items:[
+['Horchata','',''],['Maracuyá','',''],['Jamaica','',''],['Nance','',''],['Guanábana','',''],['Agua de Coco','Con pulpa.','With pulp.'],
+['Licuado de Banano','',''],['Licuado de Fresa','',''],['Banano y Fresa','',''],['Jugo de Naranja','',''],
+['Café','',''],['Chocolate caliente','',''],['Kolashampan','',''],['Tropical de Uva','',''],['Refrescos','','Sodas']]}
+];
+const SHOP=[['Tortrix','Chips de maíz con limón','Lime corn chips'],['Tortrix Mix','',''],['Zambos Picositos','Chips de plátano con chile y limón','Chili-lime plantain chips'],['Rica Sula','Chips de plátano','Plantain chips'],['Taqueritos','',''],['Anillitos','',''],['Diana Jalapeños','',''],['Tío Dolmo Mix','',''],['Semitas','Pan dulce hondureño','Honduran sweet bread'],['Galletas Margaritas','',''],['Chile Olanchano','Salsa picante añejada','Aged hot sauce'],['Salsa Picante','Habanero rojo o verde','Red or green habanero'],['Bolsa de Horchata','Mezcla de semilla de morro','Morro-seed mix'],['Diana Cereza','Dulces','Candy'],['Diana Picnic','Galleta de vainilla','Vanilla wafers']];
+const SIG=['Pollo con Tajadas (pierna y muslo)','Baleada con Todo','Dino Sampler','Sopa de Caracol','Desayuno Catracho'];
+/* Horario: el que el restaurante tiene puesto en DoorDash */
+const HRS=[['Domingo','Sunday',9,18.5],['Lunes','Monday',9,18.5],['Martes','Tuesday',10,18.5],['Miércoles','Wednesday',9,18.5],['Jueves','Thursday',9,18.5],['Viernes','Friday',9,18.5],['Sábado','Saturday',9,18.5]];
+const fmt=h=>{const H=Math.floor(h),m=Math.round((h-H)*60);return `${((H+11)%12)+1}:${String(m).padStart(2,'0')} ${H<12?'AM':'PM'}`};
+
+/* --- Constructor de baleada --- */
+const ING=[
+ {k:'huevo',es:'Huevo',en:'Egg',c:'#f6d24a'},{k:'aguacate',es:'Aguacate',en:'Avocado',c:'#7fae3e'},
+ {k:'asada',es:'Carne asada',en:'Steak',c:'#6b3a22',meat:1},{k:'pollo',es:'Pollo',en:'Chicken',c:'#d8a467',meat:1},
+ {k:'chuleta',es:'Chuleta',en:'Pork chop',c:'#b5774a',meat:1},{k:'chorizo',es:'Chorizo',en:'Chorizo',c:'#b8382a',meat:1},{k:'jamon',es:'Jamón',en:'Ham',c:'#e89a9a',meat:1}];
+const sel=new Set();
+const COMBOS={'':'Baleada Sencilla','huevo':'Baleada con Huevo','aguacate':'Baleada con Aguacate','asada':'Baleada con Carne Asada','pollo':'Baleada con Pollo','chuleta':'Baleada con Chuleta','chorizo':'Baleada con Chorizo','aguacate+huevo':'Baleada con Huevo y Aguacate','chorizo+huevo':'Baleada de Huevo y Chorizo','huevo+jamon':'Baleada de Huevo y Jamón','aguacate+asada':'Baleada Asada con Aguacate','aguacate+pollo':'Baleada Pollo y Aguacate','asada+huevo':'Baleada de Carne Asada y Huevo','aguacate+chorizo+huevo':'Baleada Huevo, Chorizo y Aguacate','aguacate+asada+huevo':'Baleada con Todo','aguacate+huevo+pollo':'Baleada con Todo','aguacate+chuleta+huevo':'Baleada con Todo'};
+function layers(){
+ const g=$('#layers');let y=0;const out=[];
+ const blob=(c,i,n,dy,r)=>{let s='';for(let j=0;j<n;j++){const x=95+j*(210/(n-1||1))+((i*37+j*53)%14)-7;const yy=146-dy-((j*29+i*11)%10);s+=`<ellipse cx="${x}" cy="${yy}" rx="${r}" ry="${r*.62}" fill="${c}"/>`}return s};
+ out.push(`<g>${blob('#fbf6ea',0,9,2,15)}</g>`);
+ out.push(`<g>${blob('#fffdf6',1,12,10,5)}</g>`);
+ ING.forEach((it,i)=>{if(sel.has(it.k)){out.push(`<g class="fill">${blob(it.c,i+2,it.k==='aguacate'?6:it.k==='huevo'?8:7,12+i*2,it.k==='huevo'?10:it.k==='aguacate'?9:11)}</g>`)}});
+ g.innerHTML=out.join('');
+}
+function chips(){
+ $('#chips').innerHTML=`<span class="chip base"><i style="background:#7a2f1c"></i>${T('Frijoles, crema y queso','Beans, crema & cheese')}</span>`+ING.map(it=>`<button class="chip tap" data-k="${it.k}" aria-pressed="${sel.has(it.k)}"><i style="background:${it.c}"></i>${T(it.es,it.en)}</button>`).join('');
+ $('#chips').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{const it=ING.find(x=>x.k===b.dataset.k);
+  if(sel.has(it.k))sel.delete(it.k);else{if(it.meat)ING.filter(x=>x.meat).forEach(x=>sel.delete(x.k));sel.add(it.k)}
+  build()});
+}
+let found=null;
+function build(){
+ chips();layers();
+ const key=[...sel].sort().join('+');found=COMBOS[key]||null;
+ if(found){const d=MENU[0].items.find(x=>x[0]===found);$('#rName').textContent=found;$('#rDesc').textContent=d?T(d[1],d[2]):'';$('#rGo').hidden=false}
+ else{$('#rName').textContent=T('Pídela a tu gusto','Ask for it your way');$('#rDesc').textContent=T('Esa combinación no está tal cual en la carta. Pregúntela en el mostrador.','That exact combo isn’t on the menu. Ask at the counter.');$('#rGo').hidden=true}
+}
+$('#rGo').onclick=()=>{cat='baleadas';go('carta');setTimeout(()=>{const el=[...document.querySelectorAll('.dish')].find(d=>d.dataset.n===found);if(el){el.scrollIntoView({block:'center'});el.querySelector('.row').classList.add('hl')}},60)};
+
+/* --- Páginas --- */
+let page='inicio',cat=null;
+function plates(){
+ const all=MENU.flatMap(c=>c.items.map(i=>({i,c})));
+ $('#plates').innerHTML=SIG.map((n,k)=>{const f=all.find(x=>x.i[0]===n);return `<article class="pl"><span class="n">${esc(T(f.c.es,f.c.en))}</span><h3>${esc(n)}</h3><p>${esc(T(f.i[1],f.i[2]))}</p></article>`}).join('');
+}
+function dish(it,c,q){
+ let n=esc(it[0]);const d=esc(T(it[1],it[2]));
+ if(q){const re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');n=n.replace(re,'<mark class="hl">$1</mark>')}
+ return `<div class="dish" data-n="${esc(it[0])}"><div class="row"><span>${n}</span><em>${c?esc(T(c.es,c.en)):T('pregunte','ask')}</em></div>${d?`<p>${d}</p>`:''}</div>`;
+}
+function renderMenu(){
+ const q=$('#q').value.trim();const m=$('#menu');
+ if(q){const ql=q.toLowerCase();const hits=MENU.flatMap(c=>c.items.filter(i=>i.join(' ').toLowerCase().includes(ql)).map(i=>[i,c]));
+  m.innerHTML=`<div class="sheet">${hits.length?hits.map(([i,c])=>dish(i,c,q)).join(''):`<p class="empty">${T('No lo encontramos. Llame al (323) 939-1458 y le decimos.','Not found. Call (323) 939-1458 and we’ll help.')}</p>`}</div>`;return}
+ if(!cat){m.innerHTML=`<div class="cats">${MENU.map(c=>`<button class="cat tap" data-c="${c.id}"><h3>${esc(T(c.es,c.en))}</h3><span>${c.items.length} ${T('platos','items')}</span></button>`).join('')}</div>`;
+  m.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cat=b.dataset.c;draw();scrollTo(0,0)});return}
+ const i=MENU.findIndex(c=>c.id===cat),c=MENU[i],pv=MENU[i-1],nx=MENU[i+1];
+ m.innerHTML=`<div class="sheet"><h3>${esc(T(c.es,c.en))}</h3>${c.sub[0]?`<p class="sub">${esc(T(c.sub[0],c.sub[1]))}</p>`:''}${c.items.map(it=>dish(it,null,'')).join('')}</div>
+ <div class="pager">${pv?`<button class="btn line tap" data-c="${pv.id}">← ${esc(T(pv.es,pv.en))}</button>`:'<span></span>'}${nx?`<button class="btn line tap" data-c="${nx.id}">${esc(T(nx.es,nx.en))} →</button>`:''}</div>`;
+ m.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cat=b.dataset.c;draw();scrollTo(0,0)});
+}
+function crumb(){
+ const c=$('#crumb');
+ if(page==='carta'&&cat&&!$('#q').value.trim()){const k=MENU.find(x=>x.id===cat);
+  c.innerHTML=`<button class="back tap" aria-label="${T('Volver','Back')}"><svg><use href="#i-back"/></svg></button><button data-r="inicio">Delicias Adela</button>›<button data-r="carta">${T('Carta','Menu')}</button>›<span>${esc(T(k.es,k.en))}</span>`;
+  c.classList.add('on');c.querySelector('.back').onclick=()=>{cat=null;draw()};
+  c.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{cat=null;go(b.dataset.r)})}
+ else c.classList.remove('on');
+}
+function hours(){
+ const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+ const order=[1,2,3,4,5,6,0];
+ $('#hours').innerHTML=order.map(i=>{const x=HRS[i];return `<tr class="${i===d?'today':''}"><td>${T(x[0],x[1])}${i===d?T(' · hoy',' · today'):''}</td><td>${fmt(x[2])} – ${fmt(x[3])}</td></tr>`}).join('');
+ const t=HRS[d];const open=h>=t[2]&&h<t[3];const el=$('#openNow');el.classList.toggle('closed',!open);
+ el.querySelector('b').textContent=open?T(`Abierto · cierra a las ${fmt(t[3])}`,`Open · closes ${fmt(t[3])}`):T(`Cerrado · abre ${h<t[2]?'hoy':'mañana'} a las ${fmt(h<t[2]?t[2]:HRS[(d+1)%7][2])}`,`Closed · opens ${h<t[2]?'today':'tomorrow'} at ${fmt(h<t[2]?t[2]:HRS[(d+1)%7][2])}`);
+}
+function shelf(){$('#shelf').innerHTML=SHOP.map(p=>`<div class="prod"><b>${esc(p[0])}</b>${p[1]?`<span>${esc(T(p[1],p[2]))}</span>`:''}</div>`).join('')}
+function draw(){renderMenu();crumb();hours();plates();shelf();build()}
+function go(p){
+ page=p;document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!=='p-'+p);
+ document.querySelectorAll('.only-home').forEach(s=>s.hidden=p!=='inicio');
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===p));
+ if(location.hash!=='#'+p)history.replaceState(null,'','#'+p);
+ draw();scrollTo(0,0);
+}
+function lang(){
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-es]').forEach(e=>e.textContent=e.dataset[L]);
+ document.querySelectorAll('[data-html-es]').forEach(e=>e.innerHTML=L==='es'?e.dataset.htmlEs:e.dataset.htmlEn);
+ $('#lang').textContent=L==='es'?'EN':'ES';
+ $('#q').placeholder=T('Busca: baleada, caracol, tajadas…','Search: baleada, conch, tajadas…');
+ draw();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){cat=null;go(b.dataset.go)}});
+$('#lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+$('#q').addEventListener('input',()=>{renderMenu();crumb()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(['inicio','carta','tienda','visita'].includes(h)&&h!==page){cat=null;go(h)}});
+const h0=location.hash.slice(1);go(['inicio','carta','tienda','visita'].includes(h0)?h0:'inicio');
+}
+</script>
+</body>
+</html>
